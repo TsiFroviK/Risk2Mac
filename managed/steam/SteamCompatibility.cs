@@ -58,6 +58,10 @@ namespace Risk2Mac
                     // The macOS integration supplies Steam networking only.
                     PlayerPrefs.SetInt("HasShownFirstTimePopup", 1);
                 }
+                else
+                {
+                    SteamFallbackNotice.Install();
+                }
                 Debug.Log("RISK2MAC_PLATFORM_SELECTED: " + (steamMode ? "Steam" : "Local"));
                 return steamMode;
             }

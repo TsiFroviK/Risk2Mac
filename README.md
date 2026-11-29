@@ -10,7 +10,7 @@ This recipe targets the Windows Steam release **1.5.0#1224** (build **25921972**
 
 ## Steam integration
 
-Steam mode uses the installed Steam client for game presence, cloud profiles and DLC ownership checks. To play an expansion, its content must be present in the build and Steam must verify that your account owns it. When Steam is unavailable, the game falls back to base-game play with a separate local profile. [Steam setup and multiplayer limitations](docs/steam.md)
+Steam mode uses the installed Steam client for game presence, cloud profiles and DLC ownership checks. To play an expansion, its content must be present in the build and Steam must verify that your account owns it. The game launcher opens Steam when needed. If Steam stays unavailable, the game shows a notice and loads a separate local profile for base-game play. [Steam setup and multiplayer limitations](docs/steam.md)
 
 ## Performance
 

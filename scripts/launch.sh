@@ -1,6 +1,32 @@
 #!/bin/bash
 set -euo pipefail
 
+risk2mac_start_steam() {
+    local app_root="$1"
+    unset RISK2MAC_STEAM_AUTOSTARTED
+    if [[ ! -f "$app_root/Contents/Plugins/libRisk2MacSteamBridge.dylib" ||
+          "${RISK2MAC_FORCE_LOCAL:-}" == "1" ]]; then
+        return 0
+    fi
+    if /usr/bin/pgrep -u "$UID" -x steam_osx >/dev/null; then
+        return 0
+    fi
+    if ! /usr/bin/open -g -b com.valvesoftware.steam; then
+        printf 'Steam startup: could not open the Steam client.\n'
+        return 0
+    fi
+    export RISK2MAC_STEAM_AUTOSTARTED=1
+    printf 'Steam startup: opened Steam. Waiting for the client process.\n'
+    local attempt
+    for ((attempt=0; attempt<32; attempt++)); do
+        if /usr/bin/pgrep -u "$UID" -x steam_osx >/dev/null; then
+            return 0
+        fi
+        /bin/sleep 0.25
+    done
+    printf 'Steam startup: client process has not appeared yet.\n'
+}
+
 risk2mac_prepare_steam_overlay() {
     local app_root="$1"
     local steam_root="$HOME/Library/Application Support/Steam/Steam.AppBundle/Steam/Contents/MacOS"
@@ -87,5 +113,6 @@ printf 'Risk2Mac\nApplication: %s\nUnity log: %s\n' "$app_dir" "$unity_log"
 /bin/cat "$app_dir/Contents/Resources/PortBuild.txt"
 cd "$app_dir/Contents"
 export UNITY_DISPLAYLINK_BLIT=0
+risk2mac_start_steam "$app_dir"
 risk2mac_prepare_steam_overlay "$app_dir"
 exec "$bin_dir/Risk of Rain 2 Player" --arm64-solo-probe --disableCrossplay -logFile "$unity_log" "$@"

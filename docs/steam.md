@@ -29,13 +29,15 @@ If Steam is closed when the build finishes, the builder registers the shortcut f
 python3 scripts/steam_install.py --register-shortcut "$HOME/Library/Application Support/Steam/steamapps/common/Risk of Rain 2/Risk of Rain 2.app"
 ```
 
-Use the actual output path if you selected a different library. Launch the game from the library shortcut or Finder with Steam running. The port loads Valve-signed libraries from `~/Library/Application Support/Steam/Steam.AppBundle/`. Keep the Steam client up to date.
+Use the actual output path if you selected a different library. Launch the game from the library shortcut or Finder. If Steam is closed, the app launcher opens the installed client and gives it time to sign in. The port loads Valve-signed libraries from `~/Library/Application Support/Steam/Steam.AppBundle/`. Keep the Steam client up to date.
 
 The launcher also loads Steam's installed overlay before the Metal device is created. Shift+Tab opens it when the overlay is enabled in Steam settings. The launcher verifies Valve's signature for the current Mac architecture; it continues without the overlay if Steam is closed or the renderer is missing or fails verification. Forced local mode skips overlay loading. No Valve overlay binaries are included in the repository or generated app. This early-loading fix was verified on Apple Silicon; Intel overlay behavior still needs hardware testing. [Steam overlay requirements](https://partner.steamgames.com/doc/features/overlay)
 
 Steam mode uses the game's Steam account and cloud profile path. Local play uses a separate profile with its own progress. The base game runs in local mode. Expansions require Steam to verify your ownership and the matching expansion content to be present in the build.
 
-When Steam initialization, account access or required interface checks fail, the app automatically selects local mode during startup. To explicitly launch in local mode for troubleshooting, run the bundle launcher with `RISK2MAC_FORCE_LOCAL=1`.
+If Steam is still unavailable when the game selects a platform, the main menu shows a notice before you continue with the separate local profile. To return to your Steam progress, sign in to Steam and relaunch the game. Run History in the Logbook uses a shared folder, so it can include runs from both modes even though their unlocks are stored separately.
+
+To intentionally play locally for this launch, use `RISK2MAC_FORCE_LOCAL=1`. This skips Steam startup and the fallback notice.
 
 ```bash
 RISK2MAC_FORCE_LOCAL=1 "/path/to/Risk of Rain 2.app/Contents/MacOS/Risk of Rain 2"

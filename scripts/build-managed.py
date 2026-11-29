@@ -384,8 +384,10 @@ def install_steam(managed, scratch, dotnet):
     helper = scratch / "Risk2Mac.Steam.dll"
     references = (*RUNTIME_REFS, "netstandard.dll", "UnityEngine.CoreModule.dll",
                   "UnityEngine.UNETModule.dll", "com.unity.multiplayer-hlapi.Runtime.dll",
+                    "UnityEngine.UIModule.dll", "UnityEngine.UI.dll",
                   "RoR2Arm64.ManagedSolo.dll", "RoR2.dll", "Facepunch.Steamworks.dll")
-    steam_sources = ("SteamAchievements.cs", "SteamCompatibility.cs", "SteamExternalTransport.cs")
+    steam_sources = ("SteamAchievements.cs", "SteamCompatibility.cs", "SteamExternalTransport.cs",
+                     "SteamFallbackNotice.cs")
     compile_dll(dotnet, csc, [managed / name for name in references],
                 [SOURCE / "steam" / name for name in steam_sources], helper)
     patched = scratch / "steam-patched"
