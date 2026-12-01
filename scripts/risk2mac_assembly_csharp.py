@@ -13,10 +13,10 @@ from risk2mac_ai_navigation import find_ai_navigation_analyzer, response_path
 
 
 OUTPUT_NAME = "Assembly-CSharp.dll"
-INPUT_SHA256 = "22bd24084b3f0d10658c737115b2866d9e717188ded6ef8e0375647cf9fe9091"
-OUTPUT_SHA256 = "2d6200b5c4a746d50dcc7a5ff4b5cc5d2c939f27fbd8d03275fc181c89094ebf"
-SOURCES_SHA256 = "f77de0f723e9fd376e890e62440bd8fe9c6e6e2c301fcec0681f73e22122c705"
-COMPILED_SHAPE_SHA256 = "3f121711edc9926dd9de44c39a639ca137c2abe598fe57edf9e5b135cf8be008"
+INPUT_SHA256 = "861f1e995f7d26e977956ad6a38b1813e7e104c38ee1346b60d2d675bc1004dd"
+OUTPUT_SHA256 = "11105da3a8a4c22039565c4460eb5b874b28d37ced970fa8e16e2355602d07e0"
+SOURCES_SHA256 = "0785b4ce87af7b505492137a598651509c308b33da70e3472ca64336b551acbe"
+COMPILED_SHAPE_SHA256 = "4edcce9c88b5b47c3698c18b945fcb0c7878da72a705e9cda7ddb8be90aa6489"
 
 ILSPY_VERSION = "9.1.0.7988"
 ILSPY_NAME = f"ilspycmd.{ILSPY_VERSION}.nupkg"
@@ -44,12 +44,12 @@ QUALIFY_NAMES = {
 # Normalize the reviewed build's timestamp and debug identifiers so each Mac
 # produces the same assembly from the Steam inputs.
 BUILD_METADATA = {
-    0x88: bytes.fromhex("366b046b"),
-    0x1EFB8: bytes.fromhex("1596de1653a05042a48700f1dca4025b"),
-    0x21520: bytes.fromhex("1800fba3"),
-    0x21558: bytes.fromhex("846d386a77d553498eabd1e99d73a714"),
-    0x2156C: b".\\Library\\Bee\\artifacts\\200b0aP.dag\\Assembly-CSharp.pdb".ljust(260, b"\0"),
-    0x21677: bytes.fromhex("846d386a77d553298eabd1e99d73a7141800fb23ade70f0bd76073107e42ad7c"),
+    0x88: bytes.fromhex("76d90e6b"),
+    0x1F094: bytes.fromhex("fe3eca00ed53a450b3bf6005646e82c0"),
+    0x215FC: bytes.fromhex("ef5386aa"),
+    0x21634: bytes.fromhex("e7cd949f6aabd14b9fbc1d57eff5c18c"),
+    0x21648: b".\\Library\\Bee\\artifacts\\200b0aP.dag\\Assembly-CSharp.pdb".ljust(260, b"\0"),
+    0x21753: bytes.fromhex("e7cd949f6aabd1fbdfbc1d57eff5c18cef5386aac2807cd97fd1b24e286d7788"),
 }
 
 
@@ -126,7 +126,7 @@ def canonical_assembly(assembly: bytes) -> bytes:
         raise ValueError(f"Unexpected compiled {OUTPUT_NAME} size: {len(assembly)}")
     data = bytearray(assembly)
     # Restore the visibility of two synthesized static-array carrier types.
-    for offset in (0x4CAE, 0x4CBC):
+    for offset in (0x4CBA, 0x4CC8):
         if data[offset] not in (0x13, 0x15):
             raise ValueError("Unexpected compiler visibility flags in Assembly-CSharp.")
         data[offset] = 0x13

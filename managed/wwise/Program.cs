@@ -6,7 +6,7 @@ using System.Security.Cryptography;
 if(args.Length!=3)throw new ArgumentException("CompatibilityPatcher <original Wwise API.dll> <official 2024 PInvoke metadata.dll> <new output directory>");
 string input=Path.GetFullPath(args[0]),metadata=Path.GetFullPath(args[1]),output=Path.GetFullPath(args[2]);
 string inputHash=Hash(input);
-if(inputHash!="564B74EC232E81AF8FA4B65C17537A4D05890D9181281EAB0BC28BD441A3A781")throw new InvalidDataException("Expected unchanged shipped 2023 Wwise managed API.");
+if(inputHash!="341D33D8337BB0BD6E0AAB1B3A49A3E0B5466E9EAE77A6428BCDFB6F2222D771")throw new InvalidDataException("Expected unchanged shipped 2023 Wwise managed API.");
 if (Directory.Exists(output)) throw new IOException("Use a new output directory.");
 using var assembly=AssemblyDefinition.ReadAssembly(input,new ReaderParameters{InMemory=true});
 using var current=AssemblyDefinition.ReadAssembly(metadata);

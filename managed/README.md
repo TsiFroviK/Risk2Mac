@@ -14,7 +14,7 @@ The main builder rebuilds `AK.Wwise.Unity.API.dll` from the Windows assembly and
 
 ## Reuse prepared assemblies
 
-When a prepared kit comes from the October 8 Steam build, the builder regenerates `RoR2.dll`, `Assembly-CSharp.dll` and `KinematicCharacterController.dll` from the October 14 Windows files. Select Unity Editor 2023.1.0f1 to regenerate `Assembly-CSharp.dll`.
+When a prepared kit comes from an earlier supported depot, the builder regenerates the changed assemblies from the verified 1.5.1 Windows files and SDKs. Select Unity Editor 2023.1.0f1 to regenerate `Assembly-CSharp.dll`, and provide the official macOS and Windows Wwise exports to regenerate an older Wwise adapter.
 
 To reuse compatible earlier outputs with `--private`, put prepared `private`, `storage` and `wwise` entries in `PRIVATE/managed/`. The `storage` entries are `RoR2.dll` and `ModLoader.dll` before the storage patch. Use the compatible baseline hash from the manifest. If you have an existing matching `.app` and backups of both pre-storage DLLs, the following command exports the managed inputs.
 

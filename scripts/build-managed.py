@@ -339,7 +339,7 @@ def install(args):
     private_sources = resolve_private_sources(private, recipe, unity_support, editor)
     plan = reemit_plan(recipe, private_sources)
     compatibility = {name: digest for name, digest in recipe["compatibility"].items()
-                     if needs_preparation(private_sources[name])}
+                     if needs_preparation(private_sources[name], recipe["files"][name])}
     wwise_directory = args.wwise_sources.expanduser().resolve(strict=True) if args.wwise_sources else None
     vendor_builds = {}
     if find_ai_navigation_analyzer(editor):

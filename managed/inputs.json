@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "windows_anchors": {
-    "RoR2.dll": "48f2758cccbe1a5efba88cffe0a68631953f489a71a92726572c15a4c57ff90c",
-    "Assembly-CSharp.dll": "22bd24084b3f0d10658c737115b2866d9e717188ded6ef8e0375647cf9fe9091",
-    "KinematicCharacterController.dll": "73b6f787b12aac5015b80fdaa25c8f977ff5fc0287a34b2fb565309def153919",
+    "RoR2.dll": "c405c3ba77b9d2aaf4c66168518ed7596b7edf58b658e95db7660926d99101e7",
+    "Assembly-CSharp.dll": "861f1e995f7d26e977956ad6a38b1813e7e104c38ee1346b60d2d675bc1004dd",
+    "KinematicCharacterController.dll": "b4f630b1aaed4f417ccb13fef09bcc59cc0245296e6ab46ae39ccc50b65b8e26",
     "ModLoader.dll": "c6cc5139b219ce0b4ae7f891888d83068b3aec6d990db8850c27edf933b0d65b",
     "Rewired_Core.dll": "3b74451386d8bb90d1cba9bf423eff9e2fe9ba1d7b3ed4ce6e3341b2b932b93a",
-    "AK.Wwise.Unity.API.dll": "564b74ec232e81af8fa4b65c17537a4d05890d9181281eab0bc28bd441a3a781"
+    "AK.Wwise.Unity.API.dll": "341d33d8337bb0bd6e0aab1b3a49a3e0b5466e9eae77a6428bcdfb6f2222d771"
   },
   "optional_wwise_sources": {
     "AkUnitySoundEnginePINVOKE_Mac.cs": "295bc30dfc9ff81143a53c22bf18b48c760b1c329815d5673e07570b3b414dfa",
@@ -18,7 +18,7 @@
       "source": "private"
     },
     "AK.Wwise.Unity.API.dll": {
-      "sha256": "5ed1ebe1e8243f31978be68a4a44fe5d55e07091ade9dbd40fde5600fe480216",
+      "sha256": "b28baf4b5f13f7ed21bec16ae2ffbb934b9275b37da38853ba69da727b6c4e47",
       "source": "wwise"
     },
     "AK.Wwise.Unity.MonoBehaviour.dll": {
@@ -34,8 +34,8 @@
       "source": "private"
     },
     "Assembly-CSharp.dll": {
-      "sha256": "2d6200b5c4a746d50dcc7a5ff4b5cc5d2c939f27fbd8d03275fc181c89094ebf",
-      "previous_input_sha256": ["1f9a276ed342f21df941049a1cfefaa37b39716689dd8ecbb8047d71178d0662", "2d22027dbf5cfb2f862028c571752620ba53a96e7865426b036e4c9a0af89038"],
+      "sha256": "11105da3a8a4c22039565c4460eb5b874b28d37ced970fa8e16e2355602d07e0",
+      "previous_input_sha256": ["1f9a276ed342f21df941049a1cfefaa37b39716689dd8ecbb8047d71178d0662", "2d22027dbf5cfb2f862028c571752620ba53a96e7865426b036e4c9a0af89038", "2d6200b5c4a746d50dcc7a5ff4b5cc5d2c939f27fbd8d03275fc181c89094ebf"],
       "source": "private"
     },
     "AsyncManagement.dll": {
@@ -59,11 +59,13 @@
       "source": "private"
     },
     "Grumpy.dll": {
-      "sha256": "6d12b3312e10b03f7dba88901d2267e671564f2f7c9db4f246a13f39b4602799",
+      "sha256": "cd4e00b54a905bb0509122e2d20b14bda204bcaee0ffc7cc8900386baac8433d",
+      "previous_input_sha256": ["6d12b3312e10b03f7dba88901d2267e671564f2f7c9db4f246a13f39b4602799"],
       "source": "private"
     },
     "HGCSharpUtils.dll": {
-      "sha256": "33679aa0b2df5155e73e8a79446f834ba7d09918aa7d2532cbe5989a5881a4b4",
+      "sha256": "940b47bcf8b8fbaf459203eed4560ef093ae27a6c10ebcf9f148be56791ed8f5",
+      "previous_input_sha256": ["33679aa0b2df5155e73e8a79446f834ba7d09918aa7d2532cbe5989a5881a4b4"],
       "source": "private"
     },
     "HGSignup.dll": {
@@ -71,16 +73,18 @@
       "source": "private"
     },
     "HGUnityUtils.dll": {
-      "sha256": "2dfb8e5dd16ec5509561eaa4f258c8ba9f866ac768925026970d2d219904e2dd",
+      "sha256": "1f4ae14bdd37b618e4fafc026c92393516441c8f7a68540a0778a4ed2ba48890",
+      "previous_input_sha256": ["2dfb8e5dd16ec5509561eaa4f258c8ba9f866ac768925026970d2d219904e2dd"],
       "source": "private"
     },
     "KinematicCharacterController.dll": {
-      "sha256": "befc81bd800ec3e20365fbd7fffb69f0324d738848dfccfce0303fdf97b41e3f",
-      "previous_input_sha256": ["baf866d023ee910aac7c3fbf7a4be9666dfc8640db2661251429988189ab82ae"],
+      "sha256": "adabcdb789f9bcc0511a30483b40780f9c86b693e293b14f78f6c3712a4e1d25",
+      "previous_input_sha256": ["befc81bd800ec3e20365fbd7fffb69f0324d738848dfccfce0303fdf97b41e3f", "baf866d023ee910aac7c3fbf7a4be9666dfc8640db2661251429988189ab82ae"],
       "source": "private"
     },
     "LegacyResourcesAPI.dll": {
-      "sha256": "934dd283bfcdc1a9c1ad192128b3afb424519ed0a772367089f241763e02e467",
+      "sha256": "947126ccad8667f47113f995577e6e70881d2d6f09cc92edd9d0e5bf24eb39c4",
+      "previous_input_sha256": ["934dd283bfcdc1a9c1ad192128b3afb424519ed0a772367089f241763e02e467"],
       "source": "private"
     },
     "ModLoader.dll": {
@@ -113,10 +117,10 @@
       "source": "private"
     },
     "RoR2.dll": {
-      "sha256": "db708ee3b4dbbf53e39b18a80193367472bfc561dd8dcd0af431a845e1f3cd08",
+      "sha256": "95f40c7a1a3161b62caf7e7d2d200f05ce28d8fc7b19669c7ddfd7b931cc4a1a",
       "source": "storage",
-      "input_sha256": "167564fb2b0c48cc8c509be721a6e54fcca9ec2c003d05a2ed6b70fc9e07a624",
-      "previous_input_sha256": ["ea13200d83e7db2342879b39c9e80f2c08808fb86e8b217387554aba574b15b5", "4f873ed808b9f074cf60bffacfc3c509e47eeaeb8d616555dc29e60d636db882"]
+      "input_sha256": "10cf2ec6f816178206bca2a10584ad7c05d55e91de7f0ee83fc5c91a829a6cd2",
+      "previous_input_sha256": ["ea13200d83e7db2342879b39c9e80f2c08808fb86e8b217387554aba574b15b5", "4f873ed808b9f074cf60bffacfc3c509e47eeaeb8d616555dc29e60d636db882", "167564fb2b0c48cc8c509be721a6e54fcca9ec2c003d05a2ed6b70fc9e07a624", "db708ee3b4dbbf53e39b18a80193367472bfc561dd8dcd0af431a845e1f3cd08"]
     },
     "RoR2Arm64.MacDpad.dll": {
       "sha256": "59097839eac3666a92caf9d58e8238ee963a7b32cd46e777d00fa1b28430bd62",

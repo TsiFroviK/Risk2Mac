@@ -3,7 +3,7 @@ using Mono.Cecil.Cil;
 using System.Security.Cryptography;
 using System.Text.Json;
 
-const string StockHash = "48F2758CCCBE1A5EFBA88CFFE0A68631953F489A71A92726572C15A4C57FF90C";
+const string StockHash = "C405C3BA77B9D2AAF4C66168518ED7596B7EDF58B658E95DB7660926D99101E7";
 if (args.Length != 4) throw new ArgumentException("GamePatcher <stock RoR2.dll> <ManagedSolo.dll> <OfflinePlatform.dll> <new output directory>");
 string stock = Path.GetFullPath(args[0]);
 string helperPath = Path.GetFullPath(args[1]);

@@ -65,13 +65,13 @@ catch (Exception error)
 static byte[] PrepareColliderAssembly(string filename)
 {
     var original = File.ReadAllBytes(filename);
-    CheckHash(original, "dafbadf2b58c2aad67a2324c1d3593af5a957e9c9f5c307d6651077c980fb02a", filename);
+    CheckHash(original, "50af7b38594ddda9657071933538e87ca0f6b8a10e9dfe037b8f412ca9c9a55a", filename);
 
     // Normalise the PE layout before editing the two reviewed sweep helper methods.
     var serialized = AsmResolver.DotNet.ModuleDefinition.FromBytes(original);
     using var intermediate = new MemoryStream();
     serialized.ToPEImage(new ManagedPEImageBuilder(), true).ToPEFile(new ManagedPEFileBuilder()).Write(intermediate);
-    CheckHash(intermediate.ToArray(), "5448e8c1654d8181d229f85e54819c4f15ed59b2ce69a2a69be64eba3038ac66",
+    CheckHash(intermediate.ToArray(), "3c866b15c16a07ce80e6b0a8f9c418be6a98a2e9e99234783212a9032845adde",
         "Normalised HGUnityUtils.dll");
     intermediate.Position = 0;
     using var assembly = AssemblyDefinition.ReadAssembly(intermediate, new ReaderParameters { InMemory = true });
@@ -109,7 +109,7 @@ static byte[] PrepareColliderAssembly(string filename)
     var il = copy.Body.GetILProcessor();
     foreach (var instruction in patch)
         il.InsertBefore(entry, instruction);
-    return WriteVerified(assembly, "2dfb8e5dd16ec5509561eaa4f258c8ba9f866ac768925026970d2d219904e2dd");
+    return WriteVerified(assembly, "1f4ae14bdd37b618e4fafc026c92393516441c8f7a68540a0778a4ed2ba48890");
 }
 
 static byte[] PrepareRenderAssembly(string filename, string unityCore)

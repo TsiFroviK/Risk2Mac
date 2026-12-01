@@ -11,8 +11,8 @@ from risk2mac_unity import VERSION
 
 
 PORT_SCRIPTS = {"RoR2Arm64.ManagedSolo.dll", "RoR2Arm64.OfflinePlatform.dll", "Risk2Mac.Steam.dll"}
-# Build 25921972 adds RoR2.Items.IgnoreMapZonesUntilRemovalBehavior to the Mac script table.
-STOCK_SCRIPTS_SHA256 = "009b0639aea7fd753d726a1f70406c7b1174ff519ce03a3020fdbc430624fec0"
+# Windows Steam 1.5.1#1252 exports thirteen additional RoR2 scripts.
+STOCK_SCRIPTS_SHA256 = "554ba6295f5178c5b306c0d48cd80b983b0325ff2b31c6bf6c5e2d48736a98e7"
 
 
 def script_identity(record):

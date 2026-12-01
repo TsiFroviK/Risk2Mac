@@ -239,7 +239,10 @@ def main():
         stage = Path(tmp)
         private = supplied or stage / "inputs"
         private.mkdir(exist_ok=True)
-        prepared_wwise = (private / "managed/AK.Wwise.Unity.API.dll").is_file()
+        prepared_api = private / "managed/AK.Wwise.Unity.API.dll"
+        managed_recipe = json.loads((ROOT / "managed/inputs.json").read_text(encoding="utf-8"))
+        expected_wwise = managed_recipe["files"][prepared_api.name]["sha256"]
+        prepared_wwise = prepared_api.is_file() and sha256(prepared_api) == expected_wwise
         private_sources = all((private / "wwise" / relative.name).is_file() for relative, _ in SOURCE_FILES.values())
         needs_wwise_sources = not (prepared_wwise or private_sources)
         wwise = discover_wwise(private, options.wwise, want_sources=needs_wwise_sources)

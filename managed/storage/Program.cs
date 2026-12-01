@@ -22,7 +22,7 @@ var dataRoot=storage.Methods.Single(m=>m.Name=="ApplicationFileSystemRoot");
 var modsRoot=storage.Methods.Single(m=>m.Name=="ModLoaderWorkingDirectory");
 var conVarRoot=storage.Methods.Single(m=>m.Name=="ConVarCacheRoot");
 var expected=new Dictionary<string,string>{
-    ["RoR2.dll"]="167564fb2b0c48cc8c509be721a6e54fcca9ec2c003d05a2ed6b70fc9e07a624",
+    ["RoR2.dll"]="10cf2ec6f816178206bca2a10584ad7c05d55e91de7f0ee83fc5c91a829a6cd2",
     ["ModLoader.dll"]="c27cf114c79abe7646dbc2062215859de14563678596fec5b52be95e8015ccc5"};
 var records=new List<object>();
 foreach(var pair in expected)

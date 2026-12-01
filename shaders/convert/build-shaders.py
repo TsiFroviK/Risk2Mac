@@ -21,10 +21,10 @@ from special_shaders import guard_cloud_depth, pack_chromatic_parameters
 
 
 HERE = Path(__file__).resolve().parent
-CORE = "ror2-base-shaders_shader_assets_all_45ab8c24dd5dcd99e5cb60900de0231b.bundle"
+CORE = "ror2-base-shaders_shader_assets_all_bb4949099f2a299c15fb2994ad8d00d8.bundle"
 CALMWATER = "calmwater_shader_assets_all_65622a9b043e2722235b979d6f466b7f.bundle"
 UI_DONOR = "calmwater_unitybuiltinshaders_244d4ed79dda70fa38b62dcf46d4ccd7.bundle"
-CORE_BASE = "25593019f571a3362341daf81d9d81860eefe7f5a3b272b4eb7106f2ccfd0a7c"
+CORE_BASE = "c0645b6a95101515d84467778bca00c1eef20df24bb7ace26dce2ba3dc5896bf"
 POSTPROCESS_UBER = "Hidden/PostProcessing/Uber"
 PYTHON_PACKAGES = {"UnityPy": "1.25.4", "lz4": "4.4.5"}
 
