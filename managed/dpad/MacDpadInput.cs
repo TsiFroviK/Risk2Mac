@@ -28,6 +28,7 @@ namespace RoR2Arm64.Input
 
         public static bool TryReadAxis(int unityJoystickId, int axisIndex, out float value)
         {
+            if (MacGamepadInput.TryReadAxis(unityJoystickId, axisIndex, out value)) return true;
             value = 0;
             if (Application.platform != RuntimePlatform.OSXPlayer || failed ||
                 (axisIndex != 6 && axisIndex != 7) || unityJoystickId <= 0 ||

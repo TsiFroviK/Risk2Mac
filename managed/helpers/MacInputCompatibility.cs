@@ -9,8 +9,8 @@ using UnityEngine;
 
 namespace RoR2Arm64
 {
-    // This is a layout repair for the observed macOS Unity-input Xbox device.
-    // It never polls or injects input through a second controller backend.
+    // Both the observed Xbox and the GameController-backed slots use the
+    // accepted generic Rewired layout, including the saved binding format.
     public sealed class MacInputCompatibility : MonoBehaviour
     {
         private const string MapName = "RoR2 macOS Xbox Unity layout v1";
@@ -57,9 +57,12 @@ namespace RoR2Arm64
 
                     foreach (Joystick joystick in player.controllers.Joysticks)
                     {
-                        if (!IsObservedXbox(joystick)) continue;
-                        NormalizeSignedTrigger(joystick, 4);
-                        NormalizeSignedTrigger(joystick, 5);
+                        if (!UsesMacLayout(joystick)) continue;
+                        if (IsObservedXbox(joystick))
+                        {
+                            NormalizeSignedTrigger(joystick, 4);
+                            NormalizeSignedTrigger(joystick, 5);
+                        }
                         ControllerMap game = FindMap(maps, joystick, 0);
                         ControllerMap menu = FindMap(maps, joystick, 2);
                         JoystickMap profileMap = RegisterProfileMap(profile, joystick, game);
@@ -84,6 +87,13 @@ namespace RoR2Arm64
             return joystick.hardwareTypeGuid == Guid.Empty &&
                 joystick.name.IndexOf("Xbox Wireless Controller", StringComparison.OrdinalIgnoreCase) >= 0 &&
                 joystick.axisCount >= 8 && joystick.buttonCount >= 15;
+        }
+
+        private static bool UsesMacLayout(Joystick joystick)
+        {
+            return IsObservedXbox(joystick) || (joystick.hardwareTypeGuid == Guid.Empty &&
+                joystick.axisCount >= 8 && joystick.buttonCount >= 15 &&
+                RoR2Arm64.Input.MacGamepadInput.IsNativeGamepadName(joystick.name));
         }
 
         private static ControllerMap FindMap(List<ControllerMap> maps, Joystick joystick, int category)
@@ -164,7 +174,8 @@ namespace RoR2Arm64
             if (existing != null) inspectedJoystickMaps.Add(existing);
             replacement.enabled = existing == null || existing.enabled;
             player.controllers.maps.AddMap(joystick, replacement);
-            Debug.Log("MAC_XBOX_LAYOUT: player=" + player.id + " category=" + category + " bindings=" + replacement.AllMaps.Count);
+            string marker = IsObservedXbox(joystick) ? "MAC_XBOX_LAYOUT" : "RISK2MAC_GAMECONTROLLER_MAP";
+            Debug.Log(marker + ": player=" + player.id + " category=" + category + " bindings=" + replacement.AllMaps.Count);
             return true;
         }
 

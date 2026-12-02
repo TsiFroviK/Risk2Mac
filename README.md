@@ -12,6 +12,10 @@ This recipe targets the Windows Steam release **1.5.1#1252** (build **26929763**
 
 Steam mode uses the installed Steam client for game presence, cloud profiles and DLC ownership checks. To play an expansion, its content must be present in the build and Steam must verify that your account owns it. The game launcher opens Steam when needed. If Steam stays unavailable, the game shows a notice and loads a separate local profile for base-game play. [Steam setup and multiplayer limitations](docs/steam.md)
 
+## Controllers
+
+Risk2Mac uses macOS GameController for DualSense and 8BitDo Ultimate 2 Wireless input. Connect the controller to macOS and check that it appears under **System Settings → Game Controllers**. For Ultimate 2 Wireless, 8BitDo lists Bluetooth in D-Input mode on macOS 26 or later. [DualSense pairing](https://support.apple.com/en-afri/111100) · [8BitDo compatibility](https://www.8bitdo.com/apple/)
+
 ## Performance
 
 Reported gameplay FPS on **Verdant Falls** with the settings below. These measurements predate the switch to direct Metal rendering on Apple Silicon in Builder 0.1.13.

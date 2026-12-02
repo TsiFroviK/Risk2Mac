@@ -274,7 +274,7 @@ def build_assemblies(windows, private, scratch, dotnet, recipe, compile_wwise, p
     # used for the reviewed helpers. The app uses its supplied macOS Mono runtime.
     dpad = output / "RoR2Arm64.MacDpad.dll"
     compile_dll(dotnet, csc, [windows / name for name in (*RUNTIME_REFS[:2], *UNITY_REFS,
-                "UnityEngine.InputLegacyModule.dll")], [SOURCE / "dpad/MacDpadInput.cs"], dpad)
+                "UnityEngine.InputLegacyModule.dll")], [SOURCE / "dpad/MacDpadInput.cs", SOURCE / "dpad/MacGamepadInput.cs"], dpad)
     storage = output / "RoR2Arm64.MacStorage.dll"
     compile_dll(dotnet, csc, [windows / name for name in (*RUNTIME_REFS, "UnityEngine.CoreModule.dll")],
                 [SOURCE / "storage/MacWritableStorage.cs"], storage)
