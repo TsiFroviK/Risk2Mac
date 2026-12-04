@@ -59,12 +59,11 @@ namespace RoR2Arm64
             }
         }
 
-        static string FallbackReason(Camera camera)
+        static string LayoutFallbackReason(Camera camera)
         {
             if (!camera || !camera.isActiveAndEnabled || camera.cameraType != CameraType.Game) return "inactive or non-game camera";
             if (camera.actualRenderingPath != RenderingPath.DeferredShading) return "rendering path";
             if (camera.stereoEnabled) return "stereo camera";
-            if ((camera.depthTextureMode & DepthTextureMode.Depth) == 0) return "no depth texture";
             if (camera.allowDynamicResolution && (ScalableBufferManager.widthScaleFactor != 1f || ScalableBufferManager.heightScaleFactor != 1f)) return "dynamic scaling";
             if (camera.scaledPixelWidth != camera.pixelWidth || camera.scaledPixelHeight != camera.pixelHeight) return "scaled viewport";
             Rect viewport = camera.rect;
@@ -94,7 +93,16 @@ namespace RoR2Arm64
             // The guard must be off for every other camera, including cameras
             // that have never acquired our command buffers.
             Shader.SetGlobalVector(SafeState, Vector4.zero);
-            var reason = FallbackReason(camera);
+            var reason = LayoutFallbackReason(camera);
+            if (copyMaterial && reason == null && (camera.depthTextureMode & DepthTextureMode.Depth) == 0)
+            {
+                // Post-processing only requests depth when the current effects need it.
+                // The cloud guard also needs it on gameplay cameras with SSAO inactive.
+                if (camera.GetComponent<RoR2.SceneCamera>())
+                    camera.depthTextureMode |= DepthTextureMode.Depth;
+                else
+                    reason = "no depth texture";
+            }
             if (!copyMaterial || reason != null)
             {
                 if (camera && camera.isActiveAndEnabled && camera.cameraType == CameraType.Game &&
@@ -156,7 +164,9 @@ namespace RoR2Arm64
         void LateUpdate()
         {
             removed.Clear();
-            foreach (var pair in cameras) if (FallbackReason(pair.Key) != null) removed.Add(pair.Key);
+            foreach (var pair in cameras)
+                if (LayoutFallbackReason(pair.Key) != null || (pair.Key.depthTextureMode & DepthTextureMode.Depth) == 0)
+                    removed.Add(pair.Key);
             foreach (Camera camera in removed) Remove(camera);
         }
 
