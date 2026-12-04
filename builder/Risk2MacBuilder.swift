@@ -101,8 +101,8 @@ private struct BuilderView: View {
                         if steam {
                             PathRow(title: tr("Steam library", "Библиотека Steam"), path: $steamLibrary,
                                     hint: tr("Default Steam library", "Основная библиотека Steam"))
-                            Text(tr("The app is built inside this Steam library.",
-                                    "Приложение будет собрано в выбранной библиотеке Steam."))
+                            Text(tr("Quit Steam before registration. The app will launch from the Risk of Rain 2 library page.",
+                                    "Закройте Steam перед регистрацией. Игра будет запускаться со страницы Risk of Rain 2 в библиотеке."))
                                 .font(.caption).foregroundColor(.secondary)
                         } else {
                             PathRow(title: tr("Output folder", "Папка для готовой игры"), path: $destination,
@@ -166,8 +166,8 @@ private struct BuilderView: View {
                             Button(tr("Show in Finder", "Показать в Finder")) {
                                 NSWorkspace.shared.activateFileViewerSelecting([app])
                             }
-                            if build.needsSteamShortcut {
-                                Button(tr("Add to Steam", "Добавить в Steam")) {
+                            if build.needsSteamRegistration {
+                                Button(tr("Register in Steam", "Зарегистрировать в Steam")) {
                                     if !busy { build.registerInSteam(app) }
                                 }.disabled(busy)
                             }
@@ -500,7 +500,7 @@ private final class BuildModel: ObservableObject {
     @Published private(set) var status = ""
     @Published private(set) var logURL: URL?
     @Published private(set) var builtApp: URL?
-    @Published private(set) var needsSteamShortcut = false
+    @Published private(set) var needsSteamRegistration = false
 
     func openSetup(_ sdk: VendorSDK, unityEditor: String = "") {
         guard !running, let recipe = Bundle.main.resourceURL?.appendingPathComponent("Recipe") else { return }
@@ -535,7 +535,7 @@ private final class BuildModel: ObservableObject {
         failed = false
         progress = nil
         builtApp = nil
-        needsSteamShortcut = false
+        needsSteamRegistration = false
         status = tr("Preparing build…", "Подготовка сборки…")
         logURL = nil
         DispatchQueue.global(qos: .userInitiated).async {
@@ -553,7 +553,7 @@ private final class BuildModel: ObservableObject {
                 var registered = false
                 try self.run("/usr/bin/python3", ["-u", "scripts/build.py"] + arguments, recipe: recipe, journal: journal) { line in
                     if line.hasPrefix("Built ") { app = URL(fileURLWithPath: String(line.dropFirst(6))) }
-                    if line.hasPrefix("Steam shortcut registered.") || line.hasPrefix("Steam shortcut was already registered.") {
+                    if line.hasPrefix("Registered Risk of Rain 2 as an installed Steam game.") {
                         registered = true
                     }
                     if line.hasPrefix("["), let phase = line.dropFirst().first?.wholeNumberValue,
@@ -567,17 +567,17 @@ private final class BuildModel: ObservableObject {
                     }
                 }
                 let built = app
-                let addedToSteam = registered
+                let registeredInSteam = registered
                 DispatchQueue.main.async {
                     self.running = false
                     self.progress = 1
-                    self.needsSteamShortcut = steam && !addedToSteam
-                    if self.needsSteamShortcut {
-                        self.status = tr("Build complete. Quit Steam, then click Add to Steam to create the “Risk of Rain 2 (Risk2Mac)” shortcut.",
-                                         "Сборка готова. Закройте Steam и нажмите «Добавить в Steam», чтобы создать ярлык «Risk of Rain 2 (Risk2Mac)».")
-                    } else if addedToSteam {
-                        self.status = tr("Build complete. In your Steam Library, play the Risk2Mac shortcut (“Risk of Rain 2 (Risk2Mac)” by default).",
-                                         "Сборка готова. В библиотеке Steam запустите ярлык порта (по умолчанию «Risk of Rain 2 (Risk2Mac)»).")
+                    self.needsSteamRegistration = steam && !registeredInSteam
+                    if self.needsSteamRegistration {
+                        self.status = tr("Build complete. Check the log for the Steam registration error. Quit Steam before retrying registration.",
+                                         "Сборка готова. Причина ошибки регистрации указана в журнале. Закройте Steam перед повторной попыткой.")
+                    } else if registeredInSteam {
+                        self.status = tr("Build complete. Open Risk of Rain 2 in your Steam Library and click Play.",
+                                         "Сборка готова. Откройте Risk of Rain 2 в библиотеке Steam и нажмите «Играть».")
                     } else {
                         self.status = tr("Build complete.", "Сборка готова.")
                     }
@@ -599,19 +599,19 @@ private final class BuildModel: ObservableObject {
         running = true
         failed = false
         progress = nil
-        status = tr("Adding the Steam shortcut…", "Добавление ярлыка Steam…")
+        status = tr("Registering Risk of Rain 2 in Steam…", "Регистрация Risk of Rain 2 в Steam…")
         DispatchQueue.global(qos: .userInitiated).async {
             do {
                 let journal = try FileHandle(forWritingTo: log)
                 defer { try? journal.close() }
                 try journal.seekToEnd()
-                try self.run("/usr/bin/python3", ["-u", "scripts/steam_install.py", "--register-shortcut", app.path],
+                try self.run("/usr/bin/python3", ["-u", "scripts/steam_install.py", "--register-install", app.path],
                              recipe: recipe, journal: journal) { _ in }
                 DispatchQueue.main.async {
                     self.running = false
-                    self.needsSteamShortcut = false
-                    self.status = tr("In your Steam Library, play the Risk2Mac shortcut (“Risk of Rain 2 (Risk2Mac)” by default).",
-                                     "В библиотеке Steam запустите ярлык порта (по умолчанию «Risk of Rain 2 (Risk2Mac)»).")
+                    self.needsSteamRegistration = false
+                    self.status = tr("Open Risk of Rain 2 in your Steam Library and click Play.",
+                                     "Откройте Risk of Rain 2 в библиотеке Steam и нажмите «Играть».")
                 }
             } catch {
                 DispatchQueue.main.async {
@@ -632,8 +632,8 @@ private final class BuildModel: ObservableObject {
         if detail.contains("--setup unity") { return VendorSDK.unity.instructions }
         if detail.contains("--setup wwise") { return VendorSDK.wwise.instructions }
         if detail.contains("Quit Steam") {
-            return tr("Quit Steam and try adding the shortcut again.",
-                      "Закройте Steam и повторите добавление ярлыка.")
+            return tr("Quit Steam and try registering the game again.",
+                      "Закройте Steam и повторите регистрацию игры.")
         }
         if detail.hasPrefix("Risk2Mac") {
             return tr(detail, "Сборщик не смог завершить действие. Причина указана в журнале.")

@@ -21,15 +21,17 @@ With `--steam`, the builder chooses Steam's library and writes `steamapps/common
 
 ## Start the game
 
-Install the native Steam client and sign in to an account that owns Risk of Rain 2. In the Steam Library, select **Risk of Rain 2 (Risk2Mac)** and click **Play**. The publisher's **Risk of Rain 2** entry launches the Windows release. [Steam store](https://store.steampowered.com/app/632360/) · [Steam Support](https://help.steampowered.com/en/faqs/view/4B8B-9697-2338-40EC)
+Install the native Steam client and sign in to an account that owns Risk of Rain 2. Open the **Risk of Rain 2** library page at least once so Steam caches the game metadata. Exit Steam before the build completes. The builder marks the game installed in the selected library and adds the macOS launch target to Steam's local cache. Reopen Steam, then select **Risk of Rain 2** and click **Play**. [Steam store](https://store.steampowered.com/app/632360/)
 
-If Steam is closed when the build finishes, the builder registers the shortcut for the most recent account on that Mac. If Steam is running, use **Games → Add a Non-Steam Game → Browse** and select the built `.app` using the path in the build log. Name the shortcut **Risk of Rain 2 (Risk2Mac)** in its properties so it is easy to find in the library. You can also quit Steam and rerun only the shortcut registration step.
+Registration removes the old Risk2Mac shortcut for the local Steam account if present. If you previously forced a Steam Play compatibility tool for this game, turn that option off under **Properties → Compatibility** before playing.
+
+If Steam was open when the build finished, quit it and click **Register in Steam** in the Builder. You can also run the registration step in Terminal without rebuilding. Steam can refresh its metadata after an update. If **Play** stops opening the port, quit Steam and repeat registration.
 
 ```bash
-python3 scripts/steam_install.py --register-shortcut "$HOME/Library/Application Support/Steam/steamapps/common/Risk of Rain 2/Risk of Rain 2.app"
+python3 scripts/steam_install.py --register-install "$HOME/Library/Application Support/Steam/steamapps/common/Risk of Rain 2/Risk of Rain 2.app"
 ```
 
-Use the actual output path if you selected a different library. Launch the game from the library shortcut or Finder. If Steam is closed, the app launcher opens the installed client and gives it time to sign in. The port loads Valve-signed libraries from `~/Library/Application Support/Steam/Steam.AppBundle/`. Keep the Steam client up to date.
+Use the actual output path if you selected a different library. You can also launch from Finder. If Steam is closed, the app launcher opens the installed client and gives it time to sign in. The port loads Valve-signed libraries from `~/Library/Application Support/Steam/Steam.AppBundle/`.
 
 The launcher also loads Steam's installed overlay before the Metal device is created. Shift+Tab opens it when the overlay is enabled in Steam settings. The launcher verifies Valve's signature for the current Mac architecture; it continues without the overlay if Steam is closed or the renderer is missing or fails verification. Forced local mode skips overlay loading. No Valve overlay binaries are included in the repository or generated app. This early-loading fix was verified on Apple Silicon; Intel overlay behavior still needs hardware testing. [Steam overlay requirements](https://partner.steamgames.com/doc/features/overlay)
 

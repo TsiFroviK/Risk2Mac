@@ -7,6 +7,7 @@ import json
 import os
 from pathlib import Path
 import plistlib
+import shlex
 import shutil
 import stat
 import subprocess
@@ -17,7 +18,7 @@ from icon import install_icon
 from risk2mac_depth import find_unity_editor
 from risk2mac_unity import MANAGED_DIRECTORIES, managed_modules_match, open_unity_setup, prepare_unity, sha256
 from risk2mac_wwise_sdk import SOURCE_FILES, discover_wwise, open_wwise_setup, stage_sources
-from steam_install import PLAY_SHORTCUT_HINT, install_destination, print_shortcut_instructions, register_shortcut, steam_root
+from steam_install import PLAY_INSTALL_HINT, install_destination, register_install, steam_root
 
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -304,11 +305,12 @@ def main():
     print(f"Built {output}", flush=True)
     if steam:
         try:
-            print(register_shortcut(steam, output), flush=True)
-            print(PLAY_SHORTCUT_HINT, flush=True)
+            print(register_install(steam, output, expected_arch=arch), flush=True)
+            print(PLAY_INSTALL_HINT, flush=True)
         except (OSError, ValueError, plistlib.InvalidFileException) as error:
-            print(f"Steam shortcut could not be registered automatically: {error}", flush=True)
-            print_shortcut_instructions(output)
+            print(f"Steam could not register the installed game: {error}", flush=True)
+            print("After resolving the registration error, quit Steam and run:", flush=True)
+            print(shlex.join(["python3", "scripts/steam_install.py", "--register-install", str(output)]), flush=True)
 
 
 if __name__ == "__main__":

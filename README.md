@@ -85,11 +85,11 @@ If your Windows Steam copy is build **26929763**, copy its `steamapps/common/Ris
 1. Open the **Risk2Mac Builder** universal DMG and move the Builder into Applications. [Releases](https://github.com/TsiFroviK/Risk2Mac/releases)
 2. Select your **Windows game folder**. Use **Set up Unity** and **Set up Wwise** to open the vendors’ setup and sign-in screens if needed. For a nonstandard SDK location, select it under **Advanced inputs**.
 3. Leave **Steam integration** on to build inside a registered Steam library. For a standalone build, turn it off and select an **Output folder**.
-4. Click **Build**. When it finishes, use **Show in Finder** to locate `Risk of Rain 2.app` or launch it from the Steam shortcut. **Show log** opens the build log.
+4. Click **Build**. When it finishes, use **Show in Finder** to locate `Risk of Rain 2.app`. In Steam mode, you can also click **Play** on the game's library page. **Show log** opens the build log.
 
 The Builder checks for its own updates automatically. Choose **Update** to download the DMG, install the new Builder in its current folder, and restart it. **Later** postpones the update. **Don't remind me** turns off automatic checks, which you can re-enable in **Settings**.
 
-Steam mode adds **Risk of Rain 2 (Risk2Mac)** as a separate local shortcut. Close Steam before the build finishes for automatic registration, or close it afterward and use **Add to Steam** in the Builder. [Steam setup](docs/steam.md)
+Steam mode registers the port under **Risk of Rain 2** in your library. Quit Steam before the build finishes for automatic registration, or quit it afterward and use **Register in Steam** in the Builder. [Steam setup](docs/steam.md)
 
 ### Build from the command line
 
