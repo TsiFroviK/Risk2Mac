@@ -1,12 +1,12 @@
 {
   "inputs": {
-    "globalgamemanagers": "7a0738dfcf0ecbb5bd0797dfb858e8a9396c0d730789dd0bc5a15c2bd7194a92",
-    "globalgamemanagers.assets": "6957ea312478c879f875feb5e0fd3ce4dbf433badb80830e677692423641477e",
-    "level0": "21b01571e464c9fb3c173378333d8837fef35c72b9d4e89e98455418e944a158",
+    "globalgamemanagers": "07bd043a3927ac32b5c1c68fa05fcdd2782df2b9fc596700cae34f57d749277c",
+    "globalgamemanagers.assets": "b633c94970a7b6f480287127b73e32dab79e139ccdb19fa095a16cdf35e4ef6c",
+    "level0": "af3f9375517a3de5a6bc89dbe38eb88aad1ac5280cb98241d16e1e43d9ca88b1",
     "level0.resS": "ccb4049cf09c76910c4de037d80f69657126d30cdcbf54c25edbd1ef2e3dcc4a",
-    "resources.assets": "d71866812ead257c055ebfeb98b42cdacdff959eda6ce65cd9d84a8c7471444f",
+    "resources.assets": "edaa31dac8332e62e91ab0d91794ac84e94a86c303b86c13ace92bbd412a2b14",
     "resources.assets.resS": "45335e0c1dd79f593d7c52a370a876f43e5635e859d4992ffb22d6fc92bcb668",
-    "sharedassets0.assets": "129ff9810c981a74eaa18135f9c8bd904566c7701a345c53b5340a5d4024535c",
+    "sharedassets0.assets": "feb616d10675762652dbf6bdefd207f1e8ec996b729f55dce080e2e3c19405dd",
     "sharedassets0.assets.resS": "122e56148d176a88fc31ec70f4f6ee2998fff97b6bb91e0e8add75dcd4c48bf2",
     "Resources/unity_builtin_extra": "3437af0a10a2fa400cc88d8aacc147043c908da9cdcc515a46ad78b4a8b0c1a7",
     "Resources/unity default resources": "026e6d1d96dc2e28c72ece25f2419469d649a95e25b6929bc5cfc95bca529f8e"

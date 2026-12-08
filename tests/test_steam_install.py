@@ -157,6 +157,21 @@ class SteamRegistrationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "pending"):
             registration._manifest_update(pending, registration.MARKER_CONTENT, 200, BUILD, appinfo.TITLE)
 
+    def test_only_a_previous_risk2mac_install_can_advance_to_a_new_build(self):
+        newer = 27153641
+        marker = registration.MARKER_CONTENT
+        original = registration._manifest_contents(100, BUILD, appinfo.TITLE)
+        pending = original[:-2].replace(b'"4"', b'"6"') + f'"TargetBuildID" "{newer}"\n}}\n'.encode()
+        expected = registration._manifest_contents(200, newer, appinfo.TITLE)
+        for manifest in (original, pending):
+            self.assertEqual(registration._manifest_update(manifest, marker, 200, newer, appinfo.TITLE),
+                             (expected, marker))
+        windows = original[:-2] + b'"InstalledDepots" { "632361" { "manifest" "123" } }\n}\n'
+        for manifest, receipt, requested in ((original, None, newer), (windows, marker, newer),
+                                             (expected, marker, BUILD)):
+            with self.assertRaisesRegex(ValueError, "different build"):
+                registration._manifest_update(manifest, receipt, 200, requested, appinfo.TITLE)
+
     def test_scoped_previous_shortcut_migration_keeps_unrelated_records_byte_for_byte(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp).resolve()

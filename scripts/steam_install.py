@@ -257,16 +257,26 @@ def _manifest_update(original, marker, size, build_id, installed_directory):
     state = parse_keyvalues(original.decode("utf-8-sig")).get("appstate")
     if not isinstance(state, dict) or state.get("appid") != APP_ID or state.get("installdir") != installed_directory:
         raise ValueError("Unexpected existing Risk of Rain 2 app manifest")
-    if state.get("buildid") != str(build_id):
-        raise ValueError("The installed Risk of Rain 2 Steam manifest refers to a different build")
+    requested = str(build_id)
+    installed = state.get("buildid", "")
     flags = state.get("stateflags", "")
+    owned = marker == MARKER_CONTENT and state.get("installeddepots", {}) == {}
+    pending = (isinstance(flags, str) and flags.isascii() and flags.isdecimal()
+               and (int(flags) & ~(0x100 | 0x200 | 0x400)) == 6)
+    target = state.get("targetbuildid", "0")
+    if installed != requested:
+        # A previous native installation has no Steam depot. Advance only our
+        # own clean metadata after the caller has verified the newer app bundle.
+        if (owned and (flags == "4" or pending) and target in ("0", installed, requested)
+                and isinstance(installed, str) and installed.isascii() and installed.isdecimal()
+                and 0 < int(installed) < int(requested)):
+            return _manifest_contents(size, build_id, installed_directory), marker
+        raise ValueError("The installed Risk of Rain 2 Steam manifest refers to a different build")
     if flags == "4":
         return original, marker
     # Steam can mark our own manifest as needing a download after refreshing
     # appinfo. Repair that metadata only if no Steam depot owns the install.
-    if (marker == MARKER_CONTENT and state.get("installeddepots", {}) == {} and flags.isdecimal()
-            and (int(flags) & ~(0x100 | 0x200 | 0x400)) == 6
-            and state.get("targetbuildid", "0") in ("0", str(build_id))):
+    if owned and pending and target in ("0", requested):
         return _manifest_contents(size, build_id, installed_directory), marker
     raise ValueError("Risk of Rain 2 has a pending Steam installation or update. Complete it or choose its existing library.")
 
