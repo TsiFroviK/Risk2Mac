@@ -66,7 +66,7 @@ The first build needs an internet connection for tools and source packages. The 
 
 ### Get the supported Windows files on a Mac
 
-If your Windows Steam copy is build **27153641**, copy its `steamapps/common/Risk of Rain 2` folder to your Mac and select it in Builder. You can also download those files directly to a Mac from Windows depot `632361`, manifest `3331677817221930244`. Risk2Mac checks the game assembly and its matching asset catalog before preparing the SDKs. For 1.5.1#1252, use [Builder 0.1.17](https://github.com/TsiFroviK/Risk2Mac/releases/tag/builder-v0.1.17). For 1.5.0#1224, use [Builder 0.1.14](https://github.com/TsiFroviK/Risk2Mac/releases/tag/builder-v0.1.14). For the October 8 depot, use [Builder 0.1.11](https://github.com/TsiFroviK/Risk2Mac/releases/tag/builder-v0.1.11).
+If your Windows Steam copy is build **27153641**, copy its `steamapps/common/Risk of Rain 2` folder to your Mac and select it in Builder. You can also download those files directly to a Mac from Windows depot `632361`, manifest `3331677817221930244`. Risk2Mac checks the game assembly and its matching asset catalog before preparing the SDKs.
 
 1. Sign in to the Steam account that owns the game and open `steam://open/console` on the Mac.
 2. If you previously downloaded this depot, move that download's `depot_632361` folder aside so Steam starts with an empty destination. Keep the installed game and its saves in place.

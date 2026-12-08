@@ -66,7 +66,7 @@ Risk2Mac получает ввод DualSense и 8BitDo Ultimate 2 Wireless че�
 
 ### Как получить нужные файлы Windows на Mac
 
-Если в Steam на Windows установлена сборка **27153641**, скопируй папку `steamapps/common/Risk of Rain 2` на Mac и выбери её в Builder. Эти же файлы можно скачать сразу на Mac из Windows-депо `632361` с манифестом `3331677817221930244`. Перед подготовкой SDK Risk2Mac сверяет версию игровой библиотеки и каталога ресурсов. Для версии 1.5.1#1252 используй [Builder 0.1.17](https://github.com/TsiFroviK/Risk2Mac/releases/tag/builder-v0.1.17). Для версии 1.5.0#1224 используй [Builder 0.1.14](https://github.com/TsiFroviK/Risk2Mac/releases/tag/builder-v0.1.14). Для депо от 8 октября доступен [Builder 0.1.11](https://github.com/TsiFroviK/Risk2Mac/releases/tag/builder-v0.1.11).
+Если в Steam на Windows установлена сборка **27153641**, скопируй папку `steamapps/common/Risk of Rain 2` на Mac и выбери её в Builder. Эти же файлы можно скачать сразу на Mac из Windows-депо `632361` с манифестом `3331677817221930244`. Перед подготовкой SDK Risk2Mac сверяет версию игровой библиотеки и каталога ресурсов.
 
 1. Войди в Steam под аккаунтом, на котором куплена игра, и открой на Mac `steam://open/console`.
 2. Если этот депо уже скачивался, перемести прежнюю папку загрузки `depot_632361` в другое место, чтобы Steam скачал файлы в пустую папку. Установленную игру и сохранения оставь на месте.
