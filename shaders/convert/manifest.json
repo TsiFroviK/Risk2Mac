@@ -19,11 +19,11 @@
       "mode": "translate",
       "size": 123051
     },
-    "ror2-base-captain_static_assets_all_783780fe3076f54863ca360a78f5f706.bundle": {
-      "input": "ce62da4a93e4d15a8a738f1f1ed4dbf1ec249ae8f8139364667a9c6b1da6c2de",
-      "output": "172b72ee9c8949445df9eb7a8d94e805aa7747743c280e7351ce5224c7051845",
+    "ror2-base-captain_static_assets_all_9238ea7746508ae50c53fb237155dbbc.bundle": {
+      "input": "4361f074aea69ad41e2bd2aaa261a1bb86ce067bbbab102e5ccf7942c10c9f6b",
+      "output": "be927230fe58e1ca24135432666defa2c8a157a64641a8a6e70f6ed519010285",
       "mode": "translate",
-      "size": 1676742
+      "size": 1676723
     },
     "ror2-base-core-cameraeffects_assets_all_94dd4dba44c17c45d3272153d0693a18.bundle": {
       "input": "3b6bb7a90c72d09ec49cc1865c409a85777996ac2be83a20e7316b40aac35798",
@@ -37,11 +37,11 @@
       "mode": "translate",
       "size": 31495
     },
-    "ror2-base-engi_static_assets_all_1f4093ae3b8d94e0a1cd65798e73fdf2.bundle": {
-      "input": "b7ade1a00257eac3acbcb573314b6eef076e54474d7fabf5ede7f9c82bbbd8b2",
-      "output": "7244c7e820935355aa76c02c9e818c7587fbf09b24292ed203e9c9aa435ea0e2",
+    "ror2-base-engi_static_assets_all_2fc5c4c025f74e2ae4b53382463687db.bundle": {
+      "input": "790e4edd8f5ca14ae505ad638828df02658aa892cbec2abaf7f0b539c6d5c923",
+      "output": "7e41e872a92fc8f2b27d00943ab409a05f4965a3e58f3d5f6d8402c334ddc1ed",
       "mode": "translate",
-      "size": 374659
+      "size": 374653
     },
     "ror2-base-skymeadow_shader_assets_all_ffaec68d9b02dddbbd64030d9b864e35.bundle": {
       "input": "765d6c943bc60fd91337f114d56e4bf1d1829a53b4a9aac7beb47b3ccf56cbba",
@@ -49,13 +49,13 @@
       "mode": "translate",
       "size": 33491
     },
-    "ror2-dev-common_assets_all_5d9f4f9ab9c5ef1a4389c1222b17fc4c.bundle": {
+    "ror2-dev-common_assets_all_ddb885fa6bd4a9daa32c4c72557aa116.bundle": {
       "input": "b1e9cbc23018ad3b30625a061d8d3d1f428d01717dd2f58c4acc33415985069d",
       "output": "a880f8dc7afc370fb4c041f87de33d1965d0a83cfbbdd5db0873b2d12b9f3328",
       "mode": "translate",
       "size": 1484528
     },
-    "ror2-dlc2_static_assets_all_68205700861594de8bcb5ada8377c23e.bundle": {
+    "ror2-dlc2_static_assets_all_fdb5bc046c7f3f30d84aeb934ff26b79.bundle": {
       "input": "8b46f10710f816878a8816958be2cc410323a1613f7c012852186b400242a8b3",
       "output": "ca76237c27987477658780720e28993fd623b0b335bc28a31edf617940b72174",
       "mode": "translate",
@@ -67,25 +67,25 @@
       "mode": "translate",
       "size": 34359
     },
-    "ror2-dlc3-conduitcanyon_static_assets_all_4037f2b603d89c430dfee26946934aca.bundle": {
+    "ror2-dlc3-conduitcanyon_static_assets_all_c0c23872dc360e14093a96068b581c87.bundle": {
       "input": "f90035224f1c6202e6349830f956b5a439ca632efe183995d33c2364cbe648e1",
       "output": "544cb691f3a3e4c7fc9bd756e8d5a80482fdf5634c492b8ef0ad4482081797b8",
       "mode": "translate",
       "size": 297505
     },
-    "ror2-dlc3-repurposedcrater_scenes_all_c974bf7321d491f74f892ca80d16e20c.bundle": {
+    "ror2-dlc3-repurposedcrater_scenes_all_48cd16e5a74ad41f6454497cc816a54a.bundle": {
       "input": "ddb285c581a54d52d108848bb5061f4d9a616b849b646338c044e135d2cc65be",
       "output": "af86b6eddf1c991343e98edbf290d5e5141e686f24bef6d5f2b831d27169bb4b",
       "mode": "translate",
       "size": 14079617
     },
-    "ror2-dlc3-solutionalhaunt_assets_all_1b2c5a88382c7df72c41fc1689e72ecc.bundle": {
+    "ror2-dlc3-solutionalhaunt_assets_all_3f5c785abbc727a1fa7dd98891d35d85.bundle": {
       "input": "16423309dfeb94e06b3cda0aefd7519288a9a09e2b42d591f00a0f524dc51b9a",
       "output": "08050ea2764ff33663909a8cbd46858d2f7f04bd08e0fdd385f9dd8ba4dd4a8a",
       "mode": "translate",
       "size": 79586546
     },
-    "ror2-dlc3_assets_all_67f21ce5cec3d2c65d461651231635b4.bundle": {
+    "ror2-dlc3_assets_all_0647ec094eb8161f6136128aa9a4b756.bundle": {
       "input": "6b7066e6820701f19943220fa9c9d1bf5ce4256ccc926e2fc86e0e203fdf144e",
       "output": "cf00958c840c0c346879f61257509122672a802876f7bd1d405ec38fb17214f0",
       "mode": "translate",
@@ -97,25 +97,25 @@
       "mode": "translate",
       "size": 23987
     },
-    "ror2-junk-ancientwisp_static_assets_all_631ae65912b72dd1b9cc2fd30151695d.bundle": {
+    "ror2-junk-ancientwisp_static_assets_all_9accf234f84bef083fd7ace5709e1fef.bundle": {
       "input": "3efcd7466f5d090e7a0fa8398c203726f8187e24b91bed28505050f26cf8d336",
       "output": "3678fd999636cbe4a23c738f3292aa5304965d1af88d9b61c6331cac5dd14e20",
       "mode": "translate",
       "size": 110151
     },
-    "ror2-junk-beetlequeen_assets_all_7812118e5c740f188e91557515947302.bundle": {
+    "ror2-junk-beetlequeen_assets_all_65cd110c3797d80582965031ce4c3064.bundle": {
       "input": "3729376e9ca043ffaef6217b65b0d0f54ab9e3a2e276f9747442e8abb225ca77",
       "output": "c555dadb881446a3726d5deb18c45e3fc7a99d5ea40afafcd415aee1874ebaa0",
       "mode": "translate",
       "size": 482643
     },
-    "ror2-junk-misc_static_assets_all_147513ebdf5ae9a55206aa56474ae3cf.bundle": {
+    "ror2-junk-misc_static_assets_all_e3200a18da2134448a33a1cf265406b3.bundle": {
       "input": "f61123d72058bad0c3a2d25259bb7fe0a2820d20e2df624ddfb1b20b241fb646",
       "output": "3de7e5b7f7e826dd2e16aa4bf27b1053640f7533158efa6d0036cd78bc2fd69d",
       "mode": "translate",
       "size": 149255
     },
-    "ror2-junk-paladin_static_assets_all_6d63dbbd072380a663b77f4f2879efac.bundle": {
+    "ror2-junk-paladin_static_assets_all_eb1158d3ef06344a2978244da34b0172.bundle": {
       "input": "3b0e54aa381c8e9d4373cad489d63358487f9bfee0df973595e5592a0db7a996",
       "output": "a7b5d5c933f046841d0cf4d0a6b09fbcc89bb8282a87dea36ede2b66fde75d57",
       "mode": "translate",
@@ -139,349 +139,349 @@
       "mode": "translate",
       "size": 32154
     },
-    "ror2-base-arena_scenes_all_982b9306b6f0d269ca39d643e1ee3573.bundle": {
+    "ror2-base-arena_scenes_all_825f06a0497a0709174068aec5081f4b.bundle": {
       "input": "64271e5d6a2a1c4c0c0f8a0923e96aa16daf7f5a6fc2dedba7fb72002f7f7835",
       "output": "b75cf97d6d5cb8660f12eea192742bf5e80198050b6efd9e99380f0184d7d625",
       "mode": "compute",
       "size": 1828128
     },
-    "ror2-base-artifactworld_scenes_all_f0dc5e6fd0b2abd6dadd1d5edb045a22.bundle": {
+    "ror2-base-artifactworld_scenes_all_990fd10096b37a13be9ad2c88bd4558e.bundle": {
       "input": "35b499cadb2107495da73dd084b577585914f1cfe2c557f6dbd3e9026ac48243",
       "output": "edc2e1ef7c92ae706c4405155c47a5609bf06138a2e51bf9511bacf9399fd5db",
       "mode": "compute",
       "size": 2345659
     },
-    "ror2-base-bazaar_scenes_all_0c6e9a93a581f5c7cef56c1a9a4b66ef.bundle": {
+    "ror2-base-bazaar_scenes_all_9e1a4e73518b265ed7111a8c2e4d938d.bundle": {
       "input": "cf3a5938d7e8f091782bb1f042a61e7ecdcbae670e86808e7b68d2a2bb74d9fe",
       "output": "4b56846cb8a4587af94bc647f4e65636e40b54db89d7bcbc70094795acb33e35",
       "mode": "compute",
       "size": 4377495
     },
-    "ror2-base-core-camera_assets_all_a1671faa30d5cdf1d8d1d7ec16c96a3a.bundle": {
+    "ror2-base-core-camera_assets_all_04c64c36048d77cbfa092526a53499bc.bundle": {
       "input": "8a9abf452b6fecde568d4b3ded5b4a829cad99587f48f05a9d13344514a31eef",
       "output": "a09cea64a4672ec124c55c094666a33e1319ec733a4f80f53c1f23c772bb361b",
       "mode": "compute",
       "size": 1693823
     },
-    "ror2-base-crystalworld_scenes_all_2d3162917cd6fc37de93f036cd174769.bundle": {
+    "ror2-base-crystalworld_scenes_all_bef9c732e401296b35df0b2f506aaceb.bundle": {
       "input": "2a71085e5c6b9a482f945b49ea4448f20a359a2b1ff1cb33e84ded8269ea1f7c",
       "output": "3bf88731621d1af02cba7376e5ad08ec850b9294d05f752680a50796ed4b63fe",
       "mode": "compute",
       "size": 4271874
     },
-    "ror2-base-dampcavesimple_scenes_all_37dbf15f006016b4d9345c680e53823d.bundle": {
+    "ror2-base-dampcavesimple_scenes_all_62db8cf2b1254723a66ca6cea47931d2.bundle": {
       "input": "20bc197adbf03d71c6248a1aa349b15b62640dfadc8690ec2791a28e00d262ba",
       "output": "eb3a674c3cc68500af3f0876c44cf630e7b14f1e4f8dbd8f1f10ba7f1e24cc5e",
       "mode": "compute",
       "size": 20875992
     },
-    "ror2-base-eclipseworld_scenes_all_707c5f03d937275c7c956885635ca63b.bundle": {
+    "ror2-base-eclipseworld_scenes_all_3b444166480cf3759998831a499cb0d2.bundle": {
       "input": "bb6c6ebf964bc385c933b8167d53ad1b20cb8e2f9894d82f81df10f6ff0a356f",
       "output": "425a7137fe20c487ee832bdad2b1993c33091a567d5fac503a4d6a93d59a8ea1",
       "mode": "compute",
       "size": 1829663
     },
-    "ror2-base-golemplains_scenes_all_0acdacc386576cf2e8960caf3b4dff31.bundle": {
+    "ror2-base-golemplains_scenes_all_1ea37f2c36e36ee695f86f8fe1c34aa9.bundle": {
       "input": "f1bbae4abee21a1fb507a92dd3e12f3f50ac8dcc89016855179e67acd2eb352a",
       "output": "cb4b397003d01ba402c6242b76a17d4a29c734ed345612977a81847cd1cce948",
       "mode": "compute",
       "size": 4710295
     },
-    "ror2-base-intro_scenes_all_2c4766495460eefc162229e55839e1e4.bundle": {
+    "ror2-base-intro_scenes_all_6ab5398500bcba5e4b391d28ba635917.bundle": {
       "input": "30fa7d9a470faabe8d0dc709a637531d9f33e93536c58a6681c5cd21d05b605b",
       "output": "8879175f586aaefb048080de33a89d084611f89cb0f50089167bf2166a3f2cb2",
       "mode": "compute",
       "size": 1789164
     },
-    "ror2-base-limbo_scenes_all_ffdca98b82acf245bbc2f06604c49bf9.bundle": {
+    "ror2-base-limbo_scenes_all_6791a01be2df39fbb6f1d80c4bbc388c.bundle": {
       "input": "00c6c5df15627dd7638f43bcfde382edcd8054e4628b7017b5e6de4653cf023b",
       "output": "de254afb9a564ac76f6243f913141a870059e4f4d2c49c73188e735ad82dbde0",
       "mode": "compute",
       "size": 1817104
     },
-    "ror2-base-lobby_scenes_all_5e85d0cfb2e1375bb711094abf8f3a17.bundle": {
+    "ror2-base-lobby_scenes_all_d46c4dc732a697d5835c6faae1df976e.bundle": {
       "input": "2788fcfd370eb18d9da938731d9c791eacce7591245309ae562517d26ab4a05d",
       "output": "0ff9230b5b70ab5f64580af2f050bc955a2b006d20168b058504c09b49fe5293",
       "mode": "compute",
       "size": 1768923
     },
-    "ror2-base-logbook_scenes_all_d55ae3849408f9ffa7b70be39c584162.bundle": {
+    "ror2-base-logbook_scenes_all_b3156a67a2b3f339628cc9af81eba5f7.bundle": {
       "input": "cfdd9726ca4ba374ff9bd6016ffc72ef2bb5704b6861423b8d34744309e77d3d",
       "output": "09489c2a11038fce7ade0abfe1b160c64a123cecd66744e82b04cc12ca8115f4",
       "mode": "compute",
       "size": 1734068
     },
-    "ror2-base-moon2_scenes_all_387d70cff8bb5383b3e677583c39f577.bundle": {
+    "ror2-base-moon2_scenes_all_58b46317e8148e977791996cb1ef57f4.bundle": {
       "input": "b6edf69dbf01e11aa5944038029d9dadc9a301ee3f6674198fa0445b056f3379",
       "output": "438a435008f993a3edba3509033d55c3e21693ae1d089dd69fd0eabfc9acffbd",
       "mode": "compute",
       "size": 9062521
     },
-    "ror2-base-moon_scenes_all_37d6d3e98bec462bafdd06ff8e27dd1f.bundle": {
+    "ror2-base-moon_scenes_all_e29aa7ef26f00f7a1c50444db64201fe.bundle": {
       "input": "2c23a1fe5364268ef121643188cea5ae239caa827fb72b5611436b3890d4b34a",
       "output": "341fbf08612d278ba7d203a87a319edd507078368faaca80c538fbefda064585",
       "mode": "compute",
       "size": 10131425
     },
-    "ror2-base-mysteryspace_scenes_all_7e4b5d7ba51da65f4c7f7cfc8a87248c.bundle": {
+    "ror2-base-mysteryspace_scenes_all_8ffbaa60d05431767673efafb7b63027.bundle": {
       "input": "dcb42e7aa8dfcc42a8c4e561a0e1a358e041c40c7a7fc10981ecb6a83ea18c02",
       "output": "9972e9c7ae9a1fa32e8df81eac73e158ea7a731addf04b8bffba6870ec5ab29c",
       "mode": "compute",
       "size": 2402325
     },
-    "ror2-base-outro_scenes_all_9a9ef8b191e1bebe66f0e6d5252e4cdc.bundle": {
+    "ror2-base-outro_scenes_all_28aac19e1ade49986ed6e455063a71a0.bundle": {
       "input": "1b5d7916d7e43ea3e36a0d0b085573ea8b67d96c52fe5a4517c2b5a30ec38e93",
       "output": "5499fd488d5f431e32cf606cfe142a8a1271d8203dd7bc3b856ead15d88aac2f",
       "mode": "compute",
       "size": 2072183
     },
-    "ror2-base-rootjungle_scenes_all_82f683e9f6e8cf7825beb4da8d038751.bundle": {
+    "ror2-base-rootjungle_scenes_all_9c5636db155eafbd71f43e7e5efed633.bundle": {
       "input": "dd2d649b70e5261dfb12a96bec324f0f05be3f7f967eeb755697c4167b71071d",
       "output": "9255b9d656734e4a49c3970637899e3f62473310ff9b8065bbd7f854421ff63e",
       "mode": "compute",
       "size": 2490717
     },
-    "ror2-base-shipgraveyard_scenes_all_5bf73893a6c2ececad007a931e8ab0c7.bundle": {
+    "ror2-base-shipgraveyard_scenes_all_6e5cf160845351996e48a136d1c9c621.bundle": {
       "input": "67134dd92e5cf34a8c67a198207a9d663ba0287600383812daf3a7ea2b68e9b5",
       "output": "7fb66e48b9a7fc4faaf232886914760cfb93f0c6dbc97f202ed28f17146db046",
       "mode": "compute",
       "size": 15602549
     },
-    "ror2-base-splash_scenes_all_d137cb2711e05d57066292b7fb11de9a.bundle": {
+    "ror2-base-splash_scenes_all_0a950f5564a3e972b955fa47e5148b90.bundle": {
       "input": "777852d571d13c70f536fd0ae05d86249d242ec76117d937b4d8998a3075a65d",
       "output": "06c2440699188b229fa85d7c9e27e5adb59f9da318f1fa0c3c012ab194d242e2",
       "mode": "compute",
       "size": 1778484
     },
-    "ror2-base-title_scenes_all_e896058012bed8897727092ce9972e8d.bundle": {
+    "ror2-base-title_scenes_all_1c3f789409fa81e30032141f249381c3.bundle": {
       "input": "80cb1dc08d3addbcbc32171c1bb01dfc41e89e4ebccfa9918fd26f1daef0cb29",
       "output": "4b5c624076b1c61b29d6d3d375782a1cae621a357743662e4868ea7bb362b1e5",
       "mode": "compute",
       "size": 2544931
     },
-    "ror2-dev-itemlogbookpositionaloffsets_scenes_all_055732d7e8af610c23136c02cb8d775e.bundle": {
+    "ror2-dev-itemlogbookpositionaloffsets_scenes_all_2adff71591b7713869853a447a05ddc1.bundle": {
       "input": "a3f932358bea92a66430fbd0aa8127e6edc86ab5de85a7fb7d05fa6527787479",
       "output": "c90a00b5840e70e6b606f3375f9d2d3c9b60cff0842ba43726201c859128cf47",
       "mode": "compute",
       "size": 1819217
     },
-    "ror2-dev-renderitem_scenes_all_26aaf63237e3bd2e848df80b2f667ca2.bundle": {
+    "ror2-dev-renderitem_scenes_all_6c0dc0be42271ecab0db3e1895075545.bundle": {
       "input": "c5187a8b4b003ae43951907000a4319a1c32b1e9cec24155a750c50068bf86fd",
       "output": "4a23b08dd865fa376651743d6a7ed0ef4faa92073400a830ef7a5796158ce46d",
       "mode": "compute",
       "size": 1705358
     },
-    "ror2-dlc1-ancientloft_scenes_all_bd2f0f0aad44ad98f5cea5bfa5893a69.bundle": {
+    "ror2-dlc1-ancientloft_scenes_all_c515a32e81f23bfeab1bfea2f2b820a3.bundle": {
       "input": "459c9eff83b1971a1b1cff2daa58315cd65a78390c2991a90cc4099ada170b34",
       "output": "c59bc33f9fc981d41bb1729ca83daa3d8b6c6710a697fbbb43cc25457662b67c",
       "mode": "compute",
       "size": 2943055
     },
-    "ror2-dlc1-infinitetowerworld_scenes_all_aa4c535aaae837a0ad800656a36b9164.bundle": {
+    "ror2-dlc1-infinitetowerworld_scenes_all_c68ca2912ab22421f85175bac6fb0d8a.bundle": {
       "input": "67d74294691dd1612d2d3bdfb40c87a1d547c4b3535d8c050018f0b53e08feb8",
       "output": "038d01a6b71abbd2fb5dc51f4b6cb85f99bab57f8462a70cee13b09297821f68",
       "mode": "compute",
       "size": 1815125
     },
-    "ror2-dlc1-itdampcave_scenes_all_08c18d44ab95b9d62b0fe511d6998371.bundle": {
+    "ror2-dlc1-itdampcave_scenes_all_96ce354147c6f10f854f09a2240b2b5f.bundle": {
       "input": "c8f1f89260c3a2b8ab7e0c07af977fd4e39d9c40b0f98ffb92abefcca4524c3e",
       "output": "80139c356ba703c212635c85c7b38c9028aef38d79cff75a4a8cb9bccfc4d8d2",
       "mode": "compute",
       "size": 6598622
     },
-    "ror2-dlc1-itfrozenwall_scenes_all_c8390caa41afabae6f69f3fe4cff8fe0.bundle": {
-      "input": "73e1c47fa1d6fea289701a3c7658bbfeb4e5ea069392bf4cca386c4668f1cfb3",
-      "output": "3fd56510ec9f768fabd377cf72d4e8b341604e7e97abd482cb2e06575a1a133e",
+    "ror2-dlc1-itfrozenwall_scenes_all_53ef50663d0c6b28bf58412c5466d570.bundle": {
+      "input": "dcb2f2d05e422a802e40c255bc4aa9cd5113ab164736ff8f8cb10fac959f2118",
+      "output": "8bc7a8ccac43e3017be31cb532fc409acd463ba9a74abd6a5f236cc67d779e9c",
       "mode": "compute",
-      "size": 2597257
+      "size": 2597256
     },
-    "ror2-dlc1-itgoolake_scenes_all_bec84e7c1369763ca1e5fb9be304a3da.bundle": {
+    "ror2-dlc1-itgoolake_scenes_all_92e512946254c4f1c7c1d78cf453d1fb.bundle": {
       "input": "da6c51ecfe64bec36ce09e86b5999d52dbd6d8d8abd181672fbed911bec23c31",
       "output": "ca4cdbabbb1be2176b1dffea89f535c43600d6472342f6faac87066ed22bf928",
       "mode": "compute",
       "size": 2699534
     },
-    "ror2-dlc1-itmoon_scenes_all_d9d6740fbe1579b1cdcf71c925bfa154.bundle": {
+    "ror2-dlc1-itmoon_scenes_all_f0a49361500e050da170242f7a3e6065.bundle": {
       "input": "210352c35531e8b32523d1cc368956e633ff77907be8681ed44ba07874b78fba",
       "output": "7459536c2138e6c104f632e28ebecdfdf5f11750a838b4dd3254fcc86da12077",
       "mode": "compute",
       "size": 5249486
     },
-    "ror2-dlc1-snowyforest_scenes_all_24653ffd06f6db941b638a57ab1ef687.bundle": {
+    "ror2-dlc1-snowyforest_scenes_all_504a895b4fae5d2508d5234432974207.bundle": {
       "input": "a69a95d067770bebd5ec769eec8889a44af73625fb7c5ea44342891e2169891a",
       "output": "67e1cf6ab06e58306f29dcc898582dacbae5ef99c0c0b55f998a01da8cc505d8",
       "mode": "compute",
       "size": 5249586
     },
-    "ror2-dlc1-sulfurpools_scenes_all_43c728851ee074c0b76b239638ea1f48.bundle": {
+    "ror2-dlc1-sulfurpools_scenes_all_68d70699ba0523e68f11fe22c8faca62.bundle": {
       "input": "8b0a05ce5167f316b5c899655bcbed995d08678b95aecd4548ad65e0de9c6d8e",
       "output": "6ddcb2f0f0375f2dea249dbd345a3404cf2d6342c57922fccd78c5a37e0e4241",
       "mode": "compute",
       "size": 6837790
     },
-    "ror2-dlc1-voidoutro_scenes_all_206913317d301b0e88c0e9010e583799.bundle": {
+    "ror2-dlc1-voidoutro_scenes_all_52e297f437abffd6cbbd3967bb8b3620.bundle": {
       "input": "be94eb9e0cda8cf88fe895af83c2f782ebb6496d29ba742b2227abae60a5323a",
       "output": "d43e847baf7741c45e6b690e7595c0871550c7bfcd786939c50028a0fa46c7f7",
       "mode": "compute",
       "size": 3581456
     },
-    "ror2-dlc1-voidraid_scenes_all_cdf2a5bcd98a03732d394bae8d482a12.bundle": {
+    "ror2-dlc1-voidraid_scenes_all_dcad996fd419e7098fa13db02eae28c3.bundle": {
       "input": "a3e5d08b400363a74fc44aa3235e009434f36b65f8de8d7c53a50ae770ace39d",
       "output": "6cff2c2051c7b61826dad4c107ff4ec82c797d9e41d10540bed3d5565ea33779",
       "mode": "compute",
       "size": 8779814
     },
-    "ror2-dlc1-voidstage_scenes_all_8374ac636b246cad2fcb84d347ae4689.bundle": {
+    "ror2-dlc1-voidstage_scenes_all_71a494179e51ad6d37643823d9e6146c.bundle": {
       "input": "63f59e6e6efeced01e59566798bec80639541c114f7a3cf977592f6070f8a5f0",
       "output": "65ff5bb4b2826ffa3d7ceaba53426b0efb077ffae9531f20fadeb12faab5fa91",
       "mode": "compute",
       "size": 10082503
     },
-    "ror2-dlc1_scenes_all_aec70b46ab5e721cf3a1bba40097e079.bundle": {
+    "ror2-dlc1_scenes_all_3bef41f65ac6606b845a694da1dcc112.bundle": {
       "input": "ffc8796c907d7ccf49cd24cb93acc33ab76a909f61fce5b54c8312ad03ab6ec6",
       "output": "abcac37cc59980837ade0dc5389178084a474bacb7d9a0448af1c7d00d0a2b30",
       "mode": "compute",
       "size": 13993521
     },
-    "ror2-dlc2-artifactworld01_scenes_all_d3c41538f48802df1f4fad934de5c5d2.bundle": {
+    "ror2-dlc2-artifactworld01_scenes_all_11acd2b632f21664b9c06ecb5852a393.bundle": {
       "input": "9a12ca62fd4495a8ba843fb37278c28b9d632f06dcd90d8a4c67946cada33d8c",
       "output": "393b1da996b233a86db2dbb3e13d43ff4657e747f4c7c09718fb27b1a2e55f41",
       "mode": "compute",
       "size": 2510470
     },
-    "ror2-dlc2-artifactworld02_scenes_all_fdb7c444dcd04c8ca0ef8af181b0880b.bundle": {
-      "input": "2b1e0dc33659b7f606586abe44517776c0d94e111644d6ccdd68ecb570d4ac55",
-      "output": "3b63dabb04c2652cb5b5baf636e151b241bebdfb9e99ccd23342c77de19adeb8",
+    "ror2-dlc2-artifactworld02_scenes_all_1e7ef562381625c92365bc0a3159aacf.bundle": {
+      "input": "654dc082b9e1eef40c39b983330c2c06ab582329a8512c409a85cdea4d574636",
+      "output": "06a14f0982192ce7a42d4aa341e388a0a71c233bd7ea89da622e5d9fe7a30563",
       "mode": "compute",
       "size": 2036482
     },
-    "ror2-dlc2-artifactworld03_scenes_all_7977105b6e7682a26a2f57d7ca431760.bundle": {
+    "ror2-dlc2-artifactworld03_scenes_all_3d6fec3ee89db1aba3980dde01a48be7.bundle": {
       "input": "f1aaf8db1470dee428a65741f497220bfc4ef2c48e05fa0316ee45b86c4b481c",
       "output": "e5360a6822c22b0c7d6d117cf001789628f30b002c4410de637e0e2187370fd9",
       "mode": "compute",
       "size": 2019162
     },
-    "ror2-dlc2-eventtrigger_static_assets_all_5f4cb4f5fd0e279e86f17113e999d993.bundle": {
+    "ror2-dlc2-eventtrigger_static_assets_all_104cdcd10ef1ebbfa78daf79add4fda9.bundle": {
       "input": "9a256d1b1babae5a8b4ec9876bc68a2befae384c6273bd0624cff3f4d28bbcba",
       "output": "428e8aa6cec8e8bcab14e6969f98f9cad07d6349ff0cf67235365f6a929893bd",
       "mode": "compute",
       "size": 1712543
     },
-    "ror2-dlc2-habitat_scenes_all_47f5d18528176ed56bee0b8091686725.bundle": {
+    "ror2-dlc2-habitat_scenes_all_7583fec0b7894e99fc8645582b213fc4.bundle": {
       "input": "3611a0b80977509823423724eb943bc134834941e2e54f205acf1bef42c780e1",
       "output": "2a5f3dc19db44e5621d85b4fba7e5e3580e2544640879b0e3d71fb727f68a5ab",
       "mode": "compute",
       "size": 2323967
     },
-    "ror2-dlc2-habitatfall_scenes_all_859cdebb199b5484cdda491225da6815.bundle": {
+    "ror2-dlc2-habitatfall_scenes_all_2e90badd81fc3cd25a10da6d4ba46248.bundle": {
       "input": "1bf63d55fc4e43b4c9bbc67d964cddede7d1a954d4fe453de6c5c00773aab5f1",
       "output": "b43dd4035c696cef8df08f57416629ca873dc2c57d07765fce2a383a4e8d0798",
       "mode": "compute",
       "size": 2282629
     },
-    "ror2-dlc2-helminthroost_scenes_all_db37c5d327fa918c9cc5e2a545cf2023.bundle": {
+    "ror2-dlc2-helminthroost_scenes_all_f3d64a3f9f5c5df9cdf9953ed993c195.bundle": {
       "input": "09a2962324f5d741dc6d42dfc0a32a051f2f1705635e991d6279c9a72e7e19f7",
       "output": "2623a4e87e84cd7c087ec7c3b72cf3c7b78490b0b8e8c53421b34d2a6157f3ff",
       "mode": "compute",
       "size": 1999529
     },
-    "ror2-dlc2-meridian_scenes_all_cf783f7c63cca09934006528ebce2bdb.bundle": {
+    "ror2-dlc2-meridian_scenes_all_4f46a4042b7d9d8d2acc0fae3a447303.bundle": {
       "input": "f5aa02dc32b2562130e92824a4a3e91d37b4162fd5f743450b2dd418ea6d4ef4",
       "output": "b507e0852fb1fff0e2d82f5360dc6fb549a06f8d64645f4b1df1668d7ca7e35b",
       "mode": "compute",
       "size": 2216889
     },
-    "ror2-dlc2-village_scenes_all_d54900daccc5a033c27bddfed0d3b630.bundle": {
-      "input": "4033f1e659918be4838160999e5b93e2c5fd0ab3ce446557487de8e92ac90260",
-      "output": "41ce0862aab1ec2eea24b1e607ec7bc940db7adfb6af7b6ffd8e91ab65c90e0a",
+    "ror2-dlc2-village_scenes_all_1caab41724289e02a5c471123041f271.bundle": {
+      "input": "69b3b2b046beab421b657c4f918e7d13ac099643dc36e6d8cc8eb2806038c690",
+      "output": "9b3035480d885f90559e8f1096c37f5200c887ab45c7d666a13a136a296c640e",
       "mode": "compute",
       "size": 2239835
     },
-    "ror2-dlc2-villagenight_scenes_all_3d3a0ce760ac78e61a3c6c092650e6d2.bundle": {
-      "input": "7684410d55ccc666b09550bfd2f3ac17373099624faa689aff28e08d91056ed0",
-      "output": "9f874c6fe09694b7c37487e0c6425b70aa7746e741b64a95defadcd23a4a7d24",
+    "ror2-dlc2-villagenight_scenes_all_52ef59a196ea0dfb5afd0f3edc73c46b.bundle": {
+      "input": "e64fe7144c17d48e6c21e7900b4d7a9bfae8a5be02870ec903a700832cc0b611",
+      "output": "73f86e6d44cdeeef76af51e869bba2088220d48323891e0c28f7d8cb12d919ca",
       "mode": "compute",
       "size": 2085433
     },
-    "ror2-dlc3-computationalexchange_assets_all_f38ad47ef23ee2bff39a7f69878618ee.bundle": {
+    "ror2-dlc3-computationalexchange_assets_all_387fe81bf33888b1deca3f78364f6356.bundle": {
       "input": "4b5ccba5c637e880fa8e945dc0d9b98dcfe1382b13442f1a8f6aeede8d09cfc8",
       "output": "593d1b34516217ee35574fec1cd7d670d8fe8b517a6fbb970d6ec511cce0426b",
       "mode": "compute",
       "size": 62071715
     },
-    "ror2-dlc3-solutionalhaunt_scenes_all_2506eb93537ded82d1fd1d86129ffa85.bundle": {
-      "input": "eb4ac72d939dceafb88a64cc96c16a2fc9d1feefc144918930672fb201383522",
-      "output": "ccc85b70af9152568ef3df334895db1fe3299777783b72ade7462d40d8840187",
+    "ror2-dlc3-solutionalhaunt_scenes_all_7c11889bfb3cc2057be09917ab884d7a.bundle": {
+      "input": "7fc07c8878a7b2c07c4f21907134d12a467ab5351f760b9d2e9911929d0d37ad",
+      "output": "2f64e166c3aa91219fb181aa0cce522c9d2f5bde4eec5b3e4ae1766c78c5a1ac",
       "mode": "compute",
-      "size": 10822274
+      "size": 10822235
     },
-    "ror2-dlc4-artreview_scenes_all_6a46e63585f8d40f9242765a63caa887.bundle": {
+    "ror2-dlc4-artreview_scenes_all_457588a772cf350be309ad3dca094780.bundle": {
       "input": "fffdb92a62f3818072d09c2d30be7b868a4d802235904355d10b8357427ac662",
       "output": "22d980b4c9a10f89c9a3e13bd896a48276fc1fd6a4f4316d6aa794d693824503",
       "mode": "compute",
       "size": 1831116
     },
-    "ror2-dlc4-champrush_scenes_all_c17532d9a19a3147472a6d1a4967340b.bundle": {
+    "ror2-dlc4-champrush_scenes_all_75fd58ea1e7dc4e609c446ec06560a4a.bundle": {
       "input": "395449e5adda1a161351e25bfe07e29ff9dc0ca4a9392f3a39d458d828165faa",
       "output": "d28885f3ed8ac62922f6420d0f824a3cd50c9d24ff170f08f455b0d218b9e368",
       "mode": "compute",
       "size": 2912429
     },
-    "ror2-dlc4-fungal_scenes_all_78b562bce6ce29cdff347b4efa11208d.bundle": {
+    "ror2-dlc4-fungal_scenes_all_c82fac291936a3e544304f6d637a9e60.bundle": {
       "input": "8b0df1bc6a95a174f2b3f24626108477e008deefc59d90a4dbcf83685cbd1c06",
       "output": "92a12d797d6c6c5f326549b3b0e00e9ff440583dfff96c4e010e7b49a8a7c5fb",
       "mode": "compute",
       "size": 4686645
     },
-    "ror2-dlc4-mire_scenes_all_75b6c2c8e9a6115261c197a41203a74a.bundle": {
+    "ror2-dlc4-mire_scenes_all_866f6b38121ff30aa9bb3cfda9a8babd.bundle": {
       "input": "8c98e2ef6bd06c0ca3bf15430f8826667de0b113545da04eaf9d28b92294273c",
       "output": "af2b90a6057da4bbe07972222e68f33c0d18c3ceff363a27244a307560e74885",
       "mode": "compute",
       "size": 4996982
     },
-    "ror2-dlc4-soul-soul1_scenes_all_8ea9e4a20c62de70c815625aea090ada.bundle": {
+    "ror2-dlc4-soul-soul1_scenes_all_fdacf8afab6558aef60615ae0ffb6713.bundle": {
       "input": "dc32c3fbfa71416deebf8f9a0040bad12d0206e40b53bb1f4bf5670bde311532",
       "output": "316e6e2ad6ebe6195dbf80a8184f808bea97dd05b3bea4d160050b6b0f333e89",
       "mode": "compute",
       "size": 41755541
     },
-    "ror2-dlc4-soul_perftest_scenes_all_84eeeb4b8a933e0f43b418d6b5737b4f.bundle": {
+    "ror2-dlc4-soul_perftest_scenes_all_0941ba24cf3fe4bfc8c059fe1d578085.bundle": {
       "input": "17075ed86799aa40de695d1e520997f42981e369939623426eab9203a14238d4",
       "output": "30da4f9ee2f52dff9134a5edc552c6770b4ca4a43a8e3529008b27763162c42e",
       "mode": "compute",
       "size": 6160134
     },
-    "ror2-dlc4-ultima_scenes_all_243646a2c251d71beffade0c043478a8.bundle": {
+    "ror2-dlc4-ultima_scenes_all_5f5f5d0d57dccc8f5bcbb4418577a39c.bundle": {
       "input": "5d3ee24e6945a08f4f6976ac8092161fb9c96e78a54d114a1942fe1e70a6bca6",
       "output": "cff1b4eca0b8f7338eef32e0f3310e0443b5c3be31624f9c4b14289dbcec74f4",
       "mode": "compute",
       "size": 2583092
     },
-    "ror2-dlc4_assets_all_3cd820fd7e2b129714c0b52f967f7954.bundle": {
+    "ror2-dlc4_assets_all_50d59dc2ac4ef646195d81b3c9aaa147.bundle": {
       "input": "e9e2ec9944ef5c5e6da700d27bed47c975e3f2f5f28dec1f763b690c4910c7a1",
       "output": "8561fc8df9f0966ef652a2528536ad762f52355a32a72986a1c0e63d9082c2d4",
       "mode": "compute",
       "size": 73298418
     },
-    "ror2-junk-golemplains_trailer_scenes_all_0a2f0b1313ea7071a63863c5eb1549c0.bundle": {
+    "ror2-junk-golemplains_trailer_scenes_all_56a51a32b95e402150d0750185efa6f6.bundle": {
       "input": "6092ef2975f2fa13b6f40f96ad8cdd50a361f53e2b37360876fa365f82989664",
       "output": "6803fe9e38ea329cdb5c633672fb96fb96c3d35a54f8ce31e01c34c4393b0efd",
       "mode": "compute",
       "size": 6616086
     },
-    "ror2-junk-satellitescene_scenes_all_1df51d2648538258953d7c0377cbd740.bundle": {
+    "ror2-junk-satellitescene_scenes_all_47ef151230cfc8b8580bf2054b279304.bundle": {
       "input": "bc9e8dbefa623f405e86b23edad885ad36a9e7c56dbc20425a83662cdef7d182",
       "output": "c0cc810456e5c02f240cb1c6b444382c707766fb41b1666b82f863941b7c37d9",
       "mode": "compute",
       "size": 1711674
     },
-    "ror2-junk-space_scenes_all_cd645108b0c230ebe94b13270ba57fb1.bundle": {
+    "ror2-junk-space_scenes_all_2cc678a8e5b6e3719ad2cd3df79b2e47.bundle": {
       "input": "6be67dfed52f116694400184d975aa45f2e79e8189fc2d4526c49116bd46fbf0",
       "output": "f4eb4557d43921555eca3c565c21d78b9d5fb2aa16e741da0c5e7811e9a1c7c7",
       "mode": "compute",
       "size": 1843474
     },
-    "ror2-testingscene_scenes_all_dff74a6c4da7f13bdb6f91f4300f2914.bundle": {
+    "ror2-testingscene_scenes_all_f1ab2daa6208cc5424ff78b92d60b3d3.bundle": {
       "input": "7f6d226ab1be31c1790ff8d063066c8976ac8a360846c2632aa1a9fabcff6778",
       "output": "55c74158cc08ff17c25fac844cd425a3d6f8e5e9def4a9033a354164b50f878d",
       "mode": "compute",

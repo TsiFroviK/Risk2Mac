@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "windows_anchors": {
-    "RoR2.dll": "1957dde8fb2b54465e15304954af1fd381025234fa7bb7473073c424486ad2ef",
-    "Assembly-CSharp.dll": "6c949b09bb964cf5f67c5f3a88b810fbde81eddde827eb1711ecdc636394f4c5",
+    "RoR2.dll": "c405c3ba77b9d2aaf4c66168518ed7596b7edf58b658e95db7660926d99101e7",
+    "Assembly-CSharp.dll": "861f1e995f7d26e977956ad6a38b1813e7e104c38ee1346b60d2d675bc1004dd",
     "KinematicCharacterController.dll": "b4f630b1aaed4f417ccb13fef09bcc59cc0245296e6ab46ae39ccc50b65b8e26",
     "ModLoader.dll": "c6cc5139b219ce0b4ae7f891888d83068b3aec6d990db8850c27edf933b0d65b",
     "Rewired_Core.dll": "3b74451386d8bb90d1cba9bf423eff9e2fe9ba1d7b3ed4ce6e3341b2b932b93a",
@@ -117,10 +117,10 @@
       "source": "private"
     },
     "RoR2.dll": {
-      "sha256": "73616e3522493751bd17428cfac9ed9fba4d6c3c120fed92d666ca0fbf5584c0",
+      "sha256": "95f40c7a1a3161b62caf7e7d2d200f05ce28d8fc7b19669c7ddfd7b931cc4a1a",
       "source": "storage",
-      "input_sha256": "d3914348e4f6704dedfe48032fa501b488e6f231a9dcf9492b83b68760a77f41",
-      "previous_input_sha256": ["ea13200d83e7db2342879b39c9e80f2c08808fb86e8b217387554aba574b15b5", "4f873ed808b9f074cf60bffacfc3c509e47eeaeb8d616555dc29e60d636db882", "167564fb2b0c48cc8c509be721a6e54fcca9ec2c003d05a2ed6b70fc9e07a624", "db708ee3b4dbbf53e39b18a80193367472bfc561dd8dcd0af431a845e1f3cd08", "10cf2ec6f816178206bca2a10584ad7c05d55e91de7f0ee83fc5c91a829a6cd2", "95f40c7a1a3161b62caf7e7d2d200f05ce28d8fc7b19669c7ddfd7b931cc4a1a"]
+      "input_sha256": "10cf2ec6f816178206bca2a10584ad7c05d55e91de7f0ee83fc5c91a829a6cd2",
+      "previous_input_sha256": ["ea13200d83e7db2342879b39c9e80f2c08808fb86e8b217387554aba574b15b5", "4f873ed808b9f074cf60bffacfc3c509e47eeaeb8d616555dc29e60d636db882", "167564fb2b0c48cc8c509be721a6e54fcca9ec2c003d05a2ed6b70fc9e07a624", "db708ee3b4dbbf53e39b18a80193367472bfc561dd8dcd0af431a845e1f3cd08"]
     },
     "RoR2Arm64.MacDpad.dll": {
       "sha256": "92cd532273a7cfb36792503e583dfa92119e4ba1936040c6814fd3578e497355",

@@ -19,7 +19,7 @@ The builder downloads the matching legacy SDK headers from a pinned Facepunch co
 
 With `--steam`, the builder chooses Steam's library and writes `steamapps/common/Risk of Rain 2/Risk of Rain 2.app`. It uses Steam's registered game directory when present, otherwise the default library. To choose another library already listed under **Steam → Settings → Storage**, pass `--steam-library "/path/to/SteamLibrary"`. Omit `--output` in this mode. The output volume must support Unix permissions and the `.app` path must be new. Use `--arch arm64` or `--arch x86_64` to select the architecture explicitly.
 
-To upgrade an existing Risk2Mac installation, quit Steam and move the old `.app` out of the game folder before building into the same library. The builder advances the existing Risk2Mac registration to the new Steam build.
+To update an existing Risk2Mac installation, quit Steam and move the old `.app` out of the game folder before building into the same library. The builder updates the Risk2Mac registration to the currently supported public Steam build.
 
 ## Start the game
 

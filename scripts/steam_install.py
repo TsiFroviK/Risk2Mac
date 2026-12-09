@@ -265,11 +265,11 @@ def _manifest_update(original, marker, size, build_id, installed_directory):
                and (int(flags) & ~(0x100 | 0x200 | 0x400)) == 6)
     target = state.get("targetbuildid", "0")
     if installed != requested:
-        # A previous native installation has no Steam depot. Advance only our
-        # own clean metadata after the caller has verified the newer app bundle.
+        # Steam can roll the public branch back. The registrar checks that
+        # branch and the matching app before saving any native metadata.
         if (owned and (flags == "4" or pending) and target in ("0", installed, requested)
                 and isinstance(installed, str) and installed.isascii() and installed.isdecimal()
-                and 0 < int(installed) < int(requested)):
+                and int(installed) > 0):
             return _manifest_contents(size, build_id, installed_directory), marker
         raise ValueError("The installed Risk of Rain 2 Steam manifest refers to a different build")
     if flags == "4":
@@ -398,13 +398,13 @@ def register_install(root, app, expected_arch=None):
         original[cache] = _metadata(cache, MAX_CACHE_BYTES)
         if original[cache] is None:
             raise ValueError(REFRESH_HINT)
+        updated_cache = patch_cache(original[cache], build_id, "arm64" in architectures)
         size = sum(path.stat().st_size for path in app.rglob("*") if not path.is_symlink() and path.is_file())
         updated_manifest, updated_marker = _manifest_update(original[manifest], original[marker], size, build_id, app.parent.name)
         proposed = {library_settings: _library_update(original[library_settings], library, size)}
         if compatible_settings in original:
             proposed[compatible_settings] = _library_update(original[compatible_settings], library, size)
-        proposed.update({marker: updated_marker, manifest: updated_manifest,
-                         cache: patch_cache(original[cache], build_id, "arm64" in architectures)})
+        proposed.update({marker: updated_marker, manifest: updated_manifest, cache: updated_cache})
         legacy = _legacy_shortcuts(root, registered)
         for path, before, after, _ in legacy:
             original[path] = before
