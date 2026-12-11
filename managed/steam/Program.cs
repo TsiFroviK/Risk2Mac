@@ -20,7 +20,7 @@ var achievements = helper.MainModule.GetType("Risk2Mac.SteamAchievements");
 Directory.CreateDirectory(output);
 var report = new List<object>();
 var expected = new Dictionary<string, string> {
-    ["RoR2.dll"] = "95f40c7a1a3161b62caf7e7d2d200f05ce28d8fc7b19669c7ddfd7b931cc4a1a"
+    ["RoR2.dll"] = "d69abdb4265d03170d3e1640e6423774ad81ad847366ec0d39b08cad9a86343f"
 };
 foreach (string name in new[] { "RoR2.dll", "RoR2Arm64.OfflinePlatform.dll", "RoR2Arm64.ManagedSolo.dll", "Facepunch.Steamworks.dll" })
 {

@@ -28,8 +28,8 @@ EXECUTABLE = "AssetRipper.GUI.Free"
 WINDOWS_DATA = "Risk of Rain 2_Data"
 WINDOWS_ROOT_FILES = ("Risk of Rain 2.exe", "UnityPlayer.dll")
 INPUTS = {
-    "globalgamemanagers": "7a0738dfcf0ecbb5bd0797dfb858e8a9396c0d730789dd0bc5a15c2bd7194a92",
-    "globalgamemanagers.assets": "6957ea312478c879f875feb5e0fd3ce4dbf433badb80830e677692423641477e",
+    "globalgamemanagers": "c0dc051b7511266ce91535fcf30ed86c1a89cd57b67d033a4522a607d3fa8618",
+    "globalgamemanagers.assets": "b633c94970a7b6f480287127b73e32dab79e139ccdb19fa095a16cdf35e4ef6c",
     "Resources/unity_builtin_extra": "3437af0a10a2fa400cc88d8aacc147043c908da9cdcc515a46ad78b4a8b0c1a7",
 }
 SETTINGS = {
